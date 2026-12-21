@@ -16,9 +16,9 @@
   --sea:#0b5d8c;
   --chip:#e3e2c0;
   --night:#06140d;
-  --hero-a:#ffd27a;
-  --hero-b:#f9913a;
-  --hero-c:#e8553a;
+  --hero-a:#fa8b32;
+  --hero-b:#fb9c40;
+  --hero-c:#fead4d;
   --rock:#0b4f2c;
   --c:#00843d;
   --fg:#fff8ea;
@@ -123,7 +123,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .hero{--dusk:0;position:relative;height:calc(100svh - var(--sb) - var(--head));min-height:560px;overflow:hidden;color:#06281a;background:linear-gradient(180deg,var(--hero-a) 0%,var(--hero-b) 52%,var(--hero-c) 100%);isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0a1a3a,#1b3a6b 60%,#123a5c);opacity:calc(var(--dusk) * .7);pointer-events:none}
 .sky{position:absolute;inset:0;z-index:-2}
-.sun{--sun:clamp(200px,min(28vw,46vh),440px);--at:28%;position:absolute;width:var(--sun);aspect-ratio:1;border-radius:50%;right:calc(var(--at) - var(--sun) / 2);bottom:calc(var(--ul-h) * .74 - var(--sun) / 2);background:radial-gradient(circle,#ffdf80 0 36%,#ffc23d 37% 55%,transparent 56%);will-change:transform,translate}
+.sun{--sun:clamp(200px,min(28vw,46vh),440px);--k:1;position:absolute;width:calc(var(--sun) * var(--k));aspect-ratio:1;border-radius:50%;left:calc(var(--sx,62%) - var(--sun) * var(--k) / 2);bottom:calc(var(--sy,40%) - var(--sun) * var(--k) / 2);background:url(images/sun.svg) center/contain no-repeat;will-change:transform,translate}
 .stars{position:absolute;inset:0;width:100%;height:100%;opacity:calc(var(--dusk) * 1.2);transition:opacity .6s}
 .hero-in{position:relative;z-index:1;padding-top:clamp(22px,5.5vh,72px)}
 .hero h1{font-size:clamp(60px,min(13vw,17vh),220px);line-height:.84;letter-spacing:0;margin:12px 0 0}
@@ -139,17 +139,26 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 @keyframes drip{to{top:100%}}
 .hero{--ul-h:clamp(240px,48vh,520px)}
 .cristo{position:absolute;left:0;right:0;bottom:-1px;display:block;width:100%;height:var(--ul-h)}
-.cristo .m-a{stop-color:var(--m-a,#1f8a55)}
-.cristo .m-b{stop-color:var(--m-b,#0f6a3f)}
-.cristo .m-c{stop-color:var(--m-c,#0b4f2c)}
-.cristo .s-a{stop-color:var(--s-a,#fff8ea)}
-.cristo .s-b{stop-color:var(--s-b,#e6c9a0)}
-.cristo .far{fill:var(--far,#2f8a5a)}
-.cristo .ridge path{fill:none;stroke:rgba(4,40,24,.32);stroke-width:5;stroke-linecap:round}
-.cristo .statue{stroke:rgba(90,50,20,.35);stroke-width:1}
-.cristo .statue .ped{fill:var(--ped,#d9b98f)}
-.cristo .folds{fill:none;stroke:rgba(120,80,40,.38);stroke-width:1.3;stroke-linecap:round}
-.cristo .sea{fill:var(--sea-c,#1a5fb4)}
+/* capa: o Rio ao pôr do sol (ilustração em camadas: nuvens e frente); de noite, as mesmas formas em tons de lua */
+.cristo .kn{fill:#fccc8e}
+.cristo .k1{fill:#8c7e18}
+.cristo .k2{fill:#e2d5ba}
+.cristo .k3{fill:#746871}
+.cristo .k4{fill:#66641d}
+.cristo .k5{fill:#506e6b}
+.cristo .k6{fill:#2c4b32}
+.cristo .k7{fill:#8a796b}
+.cristo .k8{fill:#b06654}
+.cristo .k9{fill:#5b7b79}
+.cristo .k10{fill:#22402e}
+.cristo .k11{fill:#ed7b39}
+.cristo .k12{fill:#b4d9e1}
+.cristo .k13{fill:#525a26}
+.cristo .k14{fill:#fec875}
+.cristo .k15{fill:#76a6b5}
+.cristo .k16{fill:#ad9685}
+.cristo .k17{fill:#f5a34f}
+.cristo .k18{fill:#fccc8e}
 /* tela grande: o texto à esquerda equilibra o Cristo à direita */
 @media (min-width:1024px){
   .hero-in{width:min(1240px,100% - 80px);margin-inline:auto}
@@ -162,13 +171,13 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
   .hero .lede{margin-top:14px;max-width:none}
   .scrollcue{margin-top:14px;align-self:center}
   /* a altura cresce com a largura: assim o recorte nunca corta o topo da estátua */
-  .hero{--ul-h:min(max(clamp(240px,48vh,520px),29.2vw),calc(100svh - var(--sb) - var(--head) - 12px))}
+  .hero{--ul-h:min(max(clamp(240px,48vh,520px),31.8vw),calc(100svh - var(--sb) - var(--head) - 12px))}
 }
 /* tablet: texto ocupa a largura, Cristo um pouco mais alto */
 @media (min-width:600px) and (max-width:1023px){
   .hero-in{width:calc(100% - 64px);margin-inline:auto;padding-top:7vh}
   .hero h1{font-size:clamp(84px,min(20vw,15vh),180px)}
-  .sun{--sun:34vw;--at:50%}
+  .sun{--sun:34vw}
   .hero{--ul-h:clamp(250px,40vh,420px)}
 }
 /* celular: título grande mas contido, sol menor no canto */
@@ -176,16 +185,54 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
   .hero-in{width:calc(100% - 32px);margin-inline:auto;padding-top:5vh}
   .hero h1{font-size:clamp(58px,min(21vw,13vh),104px)}
   .hero .lede{font-size:17px}
-  .sun{--sun:170px;--at:50%}
+  .sun{--sun:170px}
   .hero{--ul-h:clamp(190px,32vh,270px)}
 }
-:root[data-theme="dark"] .hero{color:#fbeedd;--m-a:#1a5a3e;--m-b:#0f4230;--m-c:#082a1e;--s-a:#fffdf0;--s-b:#ffe7a8;--ped:#c9b78e;--far:#124a31;--sea-c:#123a6b}
-:root[data-theme="dark"] .sun{background:radial-gradient(circle,#fdf6e3 0 22%,rgba(253,246,227,.16) 23% 34%,transparent 35%)}
+:root[data-theme="dark"] .hero{color:#fbeedd}
+:root[data-theme="dark"] .sun{background:url(images/moon.svg) center/contain no-repeat;--k:.68}
+:root[data-theme="dark"] .cristo .kn{fill:#2a3a5e}
+:root[data-theme="dark"] .cristo .k1{fill:#282c2a}
+:root[data-theme="dark"] .cristo .k2{fill:#d9d4c3}
+:root[data-theme="dark"] .cristo .k3{fill:#282c3a}
+:root[data-theme="dark"] .cristo .k4{fill:#212729}
+:root[data-theme="dark"] .cristo .k5{fill:#212b37}
+:root[data-theme="dark"] .cristo .k6{fill:#18222b}
+:root[data-theme="dark"] .cristo .k7{fill:#2d303b}
+:root[data-theme="dark"] .cristo .k8{fill:#332e39}
+:root[data-theme="dark"] .cristo .k9{fill:#242f3b}
+:root[data-theme="dark"] .cristo .k10{fill:#152029}
+:root[data-theme="dark"] .cristo .k11{fill:#413233}
+:root[data-theme="dark"] .cristo .k12{fill:#344c5d}
+:root[data-theme="dark"] .cristo .k13{fill:#1e252a}
+:root[data-theme="dark"] .cristo .k14{fill:#534636}
+:root[data-theme="dark"] .cristo .k15{fill:#2c3b4a}
+:root[data-theme="dark"] .cristo .k16{fill:#373841}
+:root[data-theme="dark"] .cristo .k17{fill:#483b34}
+:root[data-theme="dark"] .cristo .k18{fill:#564738}
 :root[data-theme="dark"] .stars{opacity:1}
 :root[data-theme="dark"] .scrollcue i::after{background:var(--wattle)}
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]) .hero{color:#fbeedd;--m-a:#1a5a3e;--m-b:#0f4230;--m-c:#082a1e;--s-a:#fffdf0;--s-b:#ffe7a8;--ped:#c9b78e;--far:#124a31;--sea-c:#123a6b}
-  :root:not([data-theme="light"]) .sun{background:radial-gradient(circle,#fdf6e3 0 22%,rgba(253,246,227,.16) 23% 34%,transparent 35%)}
+  :root:not([data-theme="light"]) .hero{color:#fbeedd}
+  :root:not([data-theme="light"]) .sun{background:url(images/moon.svg) center/contain no-repeat;--k:.68}
+  :root:not([data-theme="light"]) .cristo .kn{fill:#2a3a5e}
+  :root:not([data-theme="light"]) .cristo .k1{fill:#282c2a}
+  :root:not([data-theme="light"]) .cristo .k2{fill:#d9d4c3}
+  :root:not([data-theme="light"]) .cristo .k3{fill:#282c3a}
+  :root:not([data-theme="light"]) .cristo .k4{fill:#212729}
+  :root:not([data-theme="light"]) .cristo .k5{fill:#212b37}
+  :root:not([data-theme="light"]) .cristo .k6{fill:#18222b}
+  :root:not([data-theme="light"]) .cristo .k7{fill:#2d303b}
+  :root:not([data-theme="light"]) .cristo .k8{fill:#332e39}
+  :root:not([data-theme="light"]) .cristo .k9{fill:#242f3b}
+  :root:not([data-theme="light"]) .cristo .k10{fill:#152029}
+  :root:not([data-theme="light"]) .cristo .k11{fill:#413233}
+  :root:not([data-theme="light"]) .cristo .k12{fill:#344c5d}
+  :root:not([data-theme="light"]) .cristo .k13{fill:#1e252a}
+  :root:not([data-theme="light"]) .cristo .k14{fill:#534636}
+  :root:not([data-theme="light"]) .cristo .k15{fill:#2c3b4a}
+  :root:not([data-theme="light"]) .cristo .k16{fill:#373841}
+  :root:not([data-theme="light"]) .cristo .k17{fill:#483b34}
+  :root:not([data-theme="light"]) .cristo .k18{fill:#564738}
   :root:not([data-theme="light"]) .stars{opacity:1}
 }
 
@@ -195,12 +242,13 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .hero.arara-go .arara{animation:araraFly 14s linear infinite}
 .arara svg{display:block;width:100%;height:auto;overflow:visible}
 .arara svg *{transform-box:view-box}
-.arara .a-body,.arara .a-tail{fill:#17479e}
-.arara .a-near path{fill:#2563c9}
-.arara .a-far path{fill:#0e2f70}
-.arara .a-beak{fill:#10151f}
-.arara .a-jaw,.arara .a-eye{fill:#ffc72c}
-.arara .a-pupil{fill:#10151f}
+.arara .a-body,.arara .a-tail{fill:var(--ab,#2f5592)}
+.arara .a-near path{fill:var(--an,#3d68a8)}
+.arara .a-near .a-hi{fill:var(--ah,#5683c0)}
+.arara .a-far path{fill:var(--af,#22406f)}
+.arara .a-beak{fill:#2b2d36}
+.arara .a-jaw,.arara .a-eye{fill:#fec875}
+.arara .a-pupil{fill:#1d2430}
 .arara-bob{animation:araraBob .62s ease-in-out infinite}
 .arara .a-near{transform-origin:84px 50px;animation:araraWing .62s ease-in-out infinite}
 .arara .a-far{transform-origin:88px 48px;animation:araraWingFar .62s ease-in-out infinite}
@@ -209,9 +257,9 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 @keyframes araraBob{0%,100%{transform:translateY(5%)}50%{transform:translateY(-7%)}}
 @keyframes araraWing{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(58deg)}}
 @keyframes araraWingFar{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(44deg)}}
-/* à noite a silhueta ganha um contorno de luz dourada */
-:root[data-theme="dark"] .arara svg{filter:drop-shadow(0 0 1.2px #ffd36b) drop-shadow(0 0 7px rgba(255,190,90,.4))}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .arara svg{filter:drop-shadow(0 0 1.2px #ffd36b) drop-shadow(0 0 7px rgba(255,190,90,.4))}}
+/* à noite a arara clareia um pouco para aparecer no céu escuro, sem contorno */
+:root[data-theme="dark"] .arara{--ab:#5d86c6;--an:#7099d6;--ah:#8bb0e2;--af:#44679f}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .arara{--ab:#5d86c6;--an:#7099d6;--ah:#8bb0e2;--af:#44679f}}
 @media (max-width:599px){.arara{width:84px;bottom:calc(var(--ul-h) * .8)}}
 @media (prefers-reduced-motion:reduce){.arara{display:none}}
 

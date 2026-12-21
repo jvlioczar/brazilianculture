@@ -279,11 +279,17 @@ if ($('hero')) {
   heroIntro();
   // em telas estreitas o enquadramento fecha no Cristo, para a estátua caber inteira
   const ul = $('hero').querySelector('.cristo');
+  // a ilustração vai de y 190 a 808 (1947 de largura); o sol nasce atrás do morro, um pouco à esquerda do Cristo
+  const W = 1947, Y0 = 190, H = 618, SUN = [1215, 470];
   const frame = () => {
     // o enquadramento acompanha o tamanho real da ilustração, para o Cristo nunca perder a cabeça
-    const r = ul.getBoundingClientRect(), vw = 420 * r.width / r.height;
-    const x = innerWidth < 1024 && vw < 1440 ? clamp(1040 - vw / 2, 0, 1440 - vw) : 1440 - vw;
-    ul.setAttribute('viewBox', `${x.toFixed(1)} 0 ${vw.toFixed(1)} 420`);
+    const r = ul.getBoundingClientRect(), vw = Math.min(W, H * r.width / r.height);
+    const x = innerWidth < 1024 && vw < W ? clamp(1330 - vw / 2, 0, W - vw) : W - vw;
+    ul.setAttribute('viewBox', `${x.toFixed(1)} ${Y0} ${vw.toFixed(1)} ${H}`);
+    // o centro do sol (e da lua) segue o mesmo ponto da ilustração em qualquer tela
+    const k = Math.max(r.height / H, r.width / vw), hero = $('hero');
+    hero.style.setProperty('--sx', (r.width - (x + vw - SUN[0]) * k).toFixed(1) + 'px');
+    hero.style.setProperty('--sy', ((Y0 + H - SUN[1]) * k).toFixed(1) + 'px');
   };
   frame(); addEventListener('resize', frame);
 }
