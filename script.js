@@ -18,6 +18,8 @@ const wiki = it => it.wk ? 'https://' + it.wk : `https://${t('pt', 'en')}.wikipe
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const PAGE = document.body.dataset.page;
 let rio; // observer de revelação ao rolar, criado no primeiro uso
+// o HTML já traz o conteúdo gravado por tools/prerender.py (para robôs que não rodam JavaScript); o script monta tudo de novo
+document.querySelectorAll('[data-pre]').forEach(el => { el.replaceChildren(); el.removeAttribute('data-pre'); });
 
 /* Paradas: id, arquivo, nome, descrição, cor, cor do texto · arquivo, nome e descrição em inglês */
 const CH_ALL = [ [ "famosos", "famosos.html", "Famosos", "Atletas, atores, escritores e criadores", "#7b2fbe", "#fff8ea", "famous-brazilians.html", "Famous Brazilians", "Athletes, actors, writers and creators" ],
