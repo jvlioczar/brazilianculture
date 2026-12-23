@@ -467,6 +467,7 @@ dicionario: [
   { n: 'Cê', t: 'C', d: 'Você, abreviado', e: 'You' },
   { n: 'Dar um jeito', t: 'D', d: 'Resolver de algum modo, mesmo sem saber como ainda', e: 'To work it out somehow' },
   { n: 'De boa', t: 'D', d: 'Tranquilo, sem problema', e: 'All good, no worries' },
+  { n: 'Dengo', t: 'D', d: 'Carinho, aconchego, chamego. Também é jeito de chamar quem se ama (“meu dengo”) e a manha de quem quer atenção', e: 'Cuddles, tender affection; also “sweetheart”' },
   { n: 'Dá um pulo lá em casa', t: 'D', d: 'Convite vago. Provavelmente ninguém vai, e tudo bem', e: 'Drop by sometime (not really)' },
   { n: 'E aí', t: 'E', d: 'O “oi” informal, com ou sem “beleza”', e: 'Hey, what’s up?' },
   { n: 'Eita', t: 'E', d: 'Espanto, surpresa ou preocupação. Serve para quase tudo, às vezes em dose dupla: “eita, eita!”', e: 'Whoa! Uh-oh!' },

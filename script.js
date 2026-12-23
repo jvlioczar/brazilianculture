@@ -291,9 +291,11 @@ if ($('hero')) {
     // o centro do sol (e da lua) segue o mesmo ponto da ilustração em qualquer tela
     const k = Math.max(r.height / H, r.width / vw), hero = $('hero');
     hero.style.setProperty('--sx', (r.width - (x + vw - SUN[0]) * k).toFixed(1) + 'px');
-    hero.style.setProperty('--sy', ((Y0 + H - SUN[1]) * k).toFixed(1) + 'px');
+    // a arte é presa pelo topo: se faltar altura, some o chão da frente, nunca a cabeça do Cristo
+    hero.style.setProperty('--sy', (r.height - (SUN[1] - Y0) * k).toFixed(1) + 'px');
   };
   frame(); addEventListener('resize', frame);
+  if ('ResizeObserver' in window) new ResizeObserver(frame).observe(ul);
 }
 
 /* Faixa com gírias */

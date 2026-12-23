@@ -467,6 +467,7 @@ dicionario: [
   { n: 'Cê', t: 'C', d: '“You”, shortened' },
   { n: 'Dar um jeito', t: 'D', d: 'To work it out somehow, even if you don’t know how yet' },
   { n: 'De boa', t: 'D', d: 'All good, no worries' },
+  { n: 'Dengo', t: 'D', d: 'Cuddles and tender affection. Also a sweet name for someone you love (“meu dengo”), or the playful whining of someone who wants attention' },
   { n: 'Dá um pulo lá em casa', t: 'D', d: '“Drop by sometime.” A vague invitation. Probably no one will, and that’s fine' },
   { n: 'E aí', t: 'E', d: 'The casual hello: “hey, what’s up?”' },
   { n: 'Eita', t: 'E', d: '“Whoa!” or “uh-oh!”. Surprise or worry for almost any occasion, sometimes doubled: “eita, eita!”' },

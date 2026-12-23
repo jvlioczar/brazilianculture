@@ -3,7 +3,8 @@
 # Cada bloco gravado leva data-pre; o script.js esvazia esses blocos antes de montar a página de novo,
 # então quem visita vê exatamente o mesmo de sempre (nada aparece duplicado).
 # Rode depois de qualquer mudança em data.js, pt/data.js ou script.js:  python tools/prerender.py
-import re, os, glob, time, html as H, subprocess, threading, functools, http.server, socketserver
+# Só algumas páginas:  python tools/prerender.py pt/natureza.html quiz.html
+import re, os, sys, glob, time, html as H, subprocess, threading, functools, http.server, socketserver
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME = r'C:\Program Files\Google\Chrome\Application\chrome.exe'
@@ -53,8 +54,11 @@ def main():
     port = srv.server_address[1]
     pages = [p for p in glob.glob(os.path.join(ROOT, '*.html')) + glob.glob(os.path.join(ROOT, 'pt', '*.html'))
              if 'data-stub' not in open(p, encoding='utf-8').read() and not p.endswith('404.html')]
+    so = sys.argv[1:]
     for p in sorted(pages):
         rel = os.path.relpath(p, ROOT).replace('\\', '/')
+        if so and rel not in so:
+            continue
         src = open(p, encoding='utf-8', newline='').read()
         nl = '\r\n' if '\r\n' in src else '\n'
         # tira o que uma rodada anterior gravou, para o script montar a página do zero
@@ -74,6 +78,7 @@ def main():
                 break
             time.sleep(1)
         else:
+            open(p, 'w', encoding='utf-8', newline='').write(src)  # devolve a página como estava
             raise SystemExit(f'{rel}: o script não montou a página')
         out, n = src0, 0
         for t in TARGETS:
