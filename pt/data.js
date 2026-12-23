@@ -4,12 +4,12 @@
    w = termo de busca na Wikipédia (opcional; o padrão é o nome) */
 window.BC = {
 
-updated: 'novembro de 2026',
+updated: 'dezembro de 2026',
 
 /* ============ FAMOSOS ============ */
 famosos: [
   { n: 'Pelé', t: 'Esporte', d: 'O Rei do Futebol. Único jogador campeão de três Copas do Mundo (1958, 1962 e 1970), fez o número 10 virar lenda. Morreu em 2022.' },
-  { n: 'Marta', t: 'Esporte', d: 'Seis vezes eleita a melhor jogadora do mundo pela FIFA e maior artilheira da história das Copas, entre homens e mulheres, com 17 gols.', w: 'Marta (futebolista)' },
+  { n: 'Marta', t: 'Esporte', d: 'Seis vezes eleita a melhor jogadora do mundo pela FIFA e maior artilheira da história das Copas femininas, com 17 gols.', w: 'Marta (futebolista)' },
   { n: 'Ayrton Senna', t: 'Esporte', d: 'Tricampeão de Fórmula 1 (1988, 1990 e 1991). Morreu em Ímola, em 1994, e o país parou para o enterro. Até hoje, é o herói de quem nem o viu correr.' },
   { n: 'Ronaldo Fenômeno', t: 'Esporte', d: 'Campeão do mundo em 1994 e 2002, quando fez os dois gols da final. Duas vezes melhor do mundo pela FIFA, voltou de lesões graves que encerrariam qualquer carreira.', w: 'Ronaldo (futebolista)' },
   { n: 'Ronaldinho Gaúcho', t: 'Esporte', d: 'O sorriso e os dribles do Barcelona. Campeão do mundo em 2002, ganhou a Bola de Ouro em 2005 e foi aplaudido de pé pela torcida do Real Madrid no Bernabéu.', w: 'Ronaldinho' },
@@ -307,7 +307,7 @@ marcas: [
   { n: 'Guaraná Antarctica', t: 'Bebidas', y: '1921', d: 'O refrigerante que os brasileiros levam na mala. Vem do guaraná, fruto da Amazônia cujo uso indígena é ancestral.' },
   { n: 'Brahma e AmBev', t: 'Bebidas', y: '1888', d: 'Da cervejaria carioca do século 19 à AmBev, base do que virou a AB InBev, a maior cervejaria do mundo, sob comando de brasileiros.', w: 'Ambev' },
   { n: 'JBS', t: 'Alimentos', y: '1953', d: 'Do açougue em Anápolis à maior processadora de carnes do mundo. Mira de críticas ambientais e centro de um grande escândalo político em 2017.' },
-  { n: 'Sadia e Perdigão', t: 'Alimentos', y: '1944', d: 'Marcas de frios e congelados que se uniram em 2009 para formar a BRF, grande exportadora mundial de frango.', w: 'BRF S.A.' },
+  { n: 'Sadia e Perdigão', t: 'Alimentos', y: '1944', d: 'Marcas de frios e congelados que se uniram em 2009 para formar a BRF, grande exportadora de frango. Em 2025, a Marfrig incorporou a BRF e virou MBRF.', w: 'BRF S.A.' },
   { n: 'Globo', t: 'Mídia', y: '1965', d: 'Um dos maiores grupos de mídia do mundo. Por décadas, ditou as novelas, o noticiário e o gosto nacional.', w: 'TV Globo' },
   { n: 'Melissa', t: 'Moda', y: '1979', d: 'A sandália de plástico com cheiro de chiclete. Fez collab com Vivienne Westwood e tem galerias em Londres e Nova York.', w: 'Melissa (marca)' },
   { n: 'Osklen', t: 'Moda', y: '1989', d: 'A marca carioca de Oskar Metsavaht, que veste o jeito “lifestyle praia” brasileiro no mundo.', wk: '' },
@@ -391,7 +391,7 @@ invencoes: [
   { n: 'Etanol e Proálcool', t: 'Invenções', y: '1975', d: 'Depois da crise do petróleo, o Brasil apostou no álcool de cana como combustível. A aposta levou ao carro flex (2003), hoje a maioria da frota brasileira.', w: 'Proálcool' },
   { n: 'Agricultura no Cerrado', t: 'Ciência', y: '1973', d: 'A Embrapa adaptou solo ácido e culturas ao Cerrado, transformando o Brasil em potência agrícola, com altos custos ambientais.', w: 'Embrapa' },
   { n: 'Geografia da Amazônia', t: 'Ciência', y: '1990', d: 'Bertha Becker mostrou que a floresta é também urbana e política, e influenciou planos de desenvolvimento sustentável da região.', w: 'Bertha Becker' },
-  { n: 'Urna eletrônica', t: 'Invenções', y: '1996', d: 'Eleições gerais 100% eletrônicas desde 2000, com resultado apurado em poucas horas, mesmo com um eleitorado de 158 milhões.', w: 'Urna eletrônica brasileira' },
+  { n: 'Urna eletrônica', t: 'Invenções', y: '1996', d: 'Eleições gerais 100% eletrônicas desde 2000, com resultado apurado em poucas horas, mesmo com um eleitorado de 158,7 milhões.', w: 'Urna eletrônica brasileira' },
   { n: 'Medalha Fields', t: 'Ciência', y: '2014', d: 'Artur Avila, carioca formado no IMPA, ganhou o “Nobel da matemática”, o primeiro para a América Latina.', w: 'Artur Avila' },
   { n: 'Pix', t: 'Invenções', y: '2020', d: 'Sistema gratuito de pagamento instantâneo do Banco Central. Virou um caso de estudo no mundo: hoje até o pipoqueiro aceita.', w: 'Pix' },
   { n: 'Genoma do coronavírus', t: 'Ciência', y: '2020', d: 'Jaqueline Goes de Jesus e Ester Sabino sequenciaram o vírus 48 horas depois do primeiro caso no país.', w: 'Jaqueline Goes de Jesus' }
@@ -525,7 +525,7 @@ recordes: [
   { k: '1º', n: 'A maior biodiversidade', d: 'O Brasil é o país com maior diversidade biológica do mundo, com cerca de 20% das espécies do planeta, em seis biomas.', t: 'Natureza', w: 'Biodiversidade do Brasil' },
   { k: '1º', n: 'Maior produtor de café', d: 'Desde o século 19, cerca de um terço do café do mundo sai do Brasil, que lidera também em suco de laranja e soja.', t: 'Economia', w: 'Café' },
   { k: '14 GW', n: 'Itaipu', d: 'Binacional com o Paraguai, é a hidrelétrica que mais gerou energia acumulada na história e foi a maior do mundo até a chinesa Três Gargantas.', t: 'Engenharia', w: 'Usina Hidrelétrica de Itaipu' },
-  { k: '2 mi+', n: 'O maior bloco de Carnaval', d: 'O Galo da Madrugada, no Recife, entrou no Guinness em 1995 e costuma reunir mais de 2 milhões de pessoas no sábado de Zé Pereira.', t: 'Cultura', w: 'Galo da Madrugada' },
+  { k: '2 mi+', n: 'O maior bloco de Carnaval', d: 'O Galo da Madrugada, no Recife, entrou no Guinness em 1994 e costuma reunir mais de 2 milhões de pessoas no sábado de Zé Pereira.', t: 'Cultura', w: 'Galo da Madrugada' },
   { k: '199 mil', n: 'O maior público no futebol', d: 'A estimativa de público na derrota para o Uruguai, no Maracanã, em 1950, o “Maracanazo”. Nunca mais se viu tanta gente num jogo de Copa.', t: 'Esporte', w: 'Maracanazo' },
   { k: '1.550 km²', n: 'Os Lençóis Maranhenses', d: 'Dunas brancas com lagoas de água da chuva, um fenômeno raro no mundo. Patrimônio Natural da Humanidade desde 2024.', t: 'Natureza' , w: 'Parque Nacional dos Lençóis Maranhenses' },
   { k: '2 milhões', n: 'A maior comunidade japonesa', d: 'O Brasil abriga a maior população de origem japonesa fora do Japão, desde o navio Kasato Maru, de 1908.', t: 'Gente', w: 'Imigração japonesa no Brasil' },
@@ -533,8 +533,8 @@ recordes: [
   { k: '8.500 m²', n: 'O maior cajueiro do mundo', d: 'Em Pirangi do Norte (RN), uma mutação fez os galhos enraizarem e formarem uma copa enorme, com apenas uma árvore.', t: 'Natureza', w: 'Cajueiro de Pirangi' },
   { k: 'Top 10', n: 'Um dos países mais desiguais', d: 'Sem disfarce: o Brasil está sempre entre os países de maior desigualdade do mundo, com renda muito concentrada no topo.', t: 'Economia', w: 'Desigualdade econômica no Brasil' },
   { k: '3 a 10 mi', n: 'A maior comunidade libanesa', d: 'É citada como a maior fora do Líbano, talvez maior que a população do próprio país. Mas não há contagem oficial: as estimativas vão de 3 a 10 milhões de descendentes.', t: 'Gente', w: 'Imigração libanesa no Brasil' },
-  { k: '1ª', n: 'A maior economia da América do Sul', d: 'O Brasil é o país de maior PIB do continente, mas não o mais rico por pessoa: nesse critério, fica atrás de Guiana, Uruguai e Chile.', t: 'Economia', w: 'Economia do Brasil' },
-  { k: '21 mi', n: 'São Paulo frente às maiores cidades', d: 'A Grande São Paulo tem cerca de 21 milhões de pessoas e está entre as maiores do mundo, mas longe do topo: pela ONU, em 2025, a mais populosa é Jacarta, com cerca de 42 milhões, o dobro.', t: 'Gente', w: 'Região Metropolitana de São Paulo' }
+  { k: '1ª', n: 'A maior economia da América do Sul', d: 'O Brasil é o país de maior PIB do continente, mas não o mais rico por pessoa: nesse critério, fica atrás de Guiana, Uruguai, Chile e Argentina.', t: 'Economia', w: 'Economia do Brasil' },
+  { k: '18,9 mi', n: 'São Paulo frente às maiores cidades', d: 'Pela ONU, em 2025, São Paulo tem 18,9 milhões de pessoas e é a maior cidade das Américas, mas longe do topo: a mais populosa é Jacarta, com cerca de 42 milhões, mais que o dobro.', t: 'Gente', w: 'Região Metropolitana de São Paulo' }
 ],
 
 /* ============ CURIOSIDADES ============ */
@@ -648,7 +648,7 @@ lugares: [
   { n: 'Ouro Preto', t: 'Monumentos', y: 'MG', d: 'A cidade do ciclo do ouro e do barroco de Aleijadinho, com ladeiras e igrejas. Primeiro lugar brasileiro tombado pela Unesco.' },
   { n: 'Basílica de Aparecida', t: 'Monumentos', y: 'SP', d: 'Santuário da padroeira e um dos maiores templos católicos do mundo. Recebe milhões de romeiros a cada ano.', w: 'Basílica de Nossa Senhora Aparecida' },
   { n: 'Congresso Nacional', t: 'Edifícios', y: 'DF', d: 'Duas torres, uma cúpula côncava e uma convexa: o símbolo da arquitetura de Niemeyer e do poder.', w: 'Palácio do Congresso Nacional' },
-  { n: 'Teatro Amazonas', t: 'Edifícios', y: 'AM', d: 'Ópera de 1896, construída com o dinheiro da borracha em Manaus, com material vindo da Europa.' },
+  { n: 'Teatro Amazonas', t: 'Edifícios', y: 'AM', d: 'Ópera de 1896, construída com o dinheiro da borracha em Manaus, com material vindo da Europa. Patrimônio Mundial da Unesco desde 2026, com o Theatro da Paz, de Belém.' },
   { n: 'MASP', t: 'Edifícios', y: 'SP', d: 'O prédio suspenso de Lina Bo Bardi na Avenida Paulista, com o maior vão livre do tipo em sua época e o mais importante acervo da América do Sul.', w: 'Museu de Arte de São Paulo' },
   { n: 'Museu do Amanhã', t: 'Edifícios', y: 'RJ', d: 'De Santiago Calatrava, na zona portuária do Rio, repaginada para os Jogos de 2016.' },
   { n: 'Instituto Inhotim', t: 'Edifícios', y: 'MG', d: 'Um parque botânico com arte contemporânea ao ar livre, entre os maiores do mundo no gênero, perto de Belo Horizonte.' },
@@ -702,8 +702,8 @@ econ: [
   { k: 'US$ 12 mil', n: 'PIB por pessoa', d: 'Renda média, longe da dos países ricos, e muito desigual entre as regiões.', t: 'Riqueza' },
   { k: 'R$ 1.621', n: 'Salário mínimo', d: 'Valor mensal desde janeiro de 2026.', t: 'Trabalho' },
   { k: '13,75%', n: 'Taxa de juros', d: 'A Selic, definida em setembro de 2026, entre as mais altas do mundo.', t: 'Dinheiro' },
-  { k: '213 mi', n: 'Pessoas', d: 'Estimativa do IBGE para 2025. Com a queda dos nascimentos, a população deve começar a encolher em cerca de 15 anos.', t: 'Gente' },
-  { k: 'Cerca de 5,5%', n: 'Desemprego', d: 'Em 2026, a taxa ficou perto de 5,4%, nível dos mais baixos desde o início da série do IBGE, em 2012.', t: 'Trabalho' }
+  { k: '214 mi', n: 'Pessoas', d: 'Estimativa do IBGE para 2026. Com a queda dos nascimentos, a população deve começar a encolher em cerca de 15 anos.', t: 'Gente' },
+  { k: '5,1%', n: 'Desemprego', d: 'Taxa do trimestre até outubro de 2026, igual à menor da série do IBGE, iniciada em 2012.', t: 'Trabalho' }
 ],
 economia: [
   { n: 'Agronegócio', t: 'Exportações', d: 'Soja, carne bovina e de frango, café, açúcar, suco de laranja. O Brasil é um dos maiores exportadores de alimentos do mundo e o agro é o coração das exportações.', w: 'Agronegócio no Brasil' },
@@ -711,7 +711,7 @@ economia: [
   { n: 'Minério de ferro', t: 'Exportações', d: 'Carajás (PA) e Minas Gerais abastecem usinas no mundo inteiro, com a China como principal destino.', w: 'Minério de ferro' },
   { n: 'Serviços e turismo', t: 'Internos', d: 'Mais de dois terços do PIB vêm de serviços. O turismo cresce, mas ainda longe do potencial de um país deste tamanho.', w: 'Economia do Brasil' },
   { n: 'Energia limpa', t: 'Internos', d: 'Hidrelétricas, eólica no Nordeste, solar e etanol. A matriz elétrica é uma das mais renováveis do mundo.', w: 'Energia no Brasil' },
-  { n: 'Trabalho informal', t: 'Pesa no bolso', d: 'Quase 40% dos trabalhadores não têm carteira assinada. O famoso “bico” mantém muitas famílias, sem aposentadoria.', w: 'Economia informal' },
+  { n: 'Trabalho informal', t: 'Pesa no bolso', d: 'Cerca de 37,5% dos trabalhadores estão na informalidade, segundo o IBGE (terceiro trimestre de 2026). O famoso “bico” mantém muitas famílias, sem aposentadoria.', w: 'Economia informal' },
   { n: 'Imposto complicado', t: 'Pesa no bolso', d: 'Muitos tributos, altos no consumo e baixos na renda dos mais ricos. A reforma de 2023 começou uma transição até 2033.', w: 'Sistema tributário do Brasil' },
   { n: 'Bolsa Família', t: 'Internos', d: 'Criado em 2003, transfere renda a famílias pobres com crianças na escola, e é referência mundial em combate à fome.', w: 'Bolsa Família' }
 ],
@@ -728,7 +728,7 @@ magnatas: [
 partidos: [
   { n: 'PT', t: 'Maiores partidos', y: '1980', d: 'Partido dos Trabalhadores, de esquerda, surgiu do sindicalismo do ABC, com Lula. Governou de 2003 a 2016 e voltou em 2023.', w: 'Partido dos Trabalhadores' },
   { n: 'PL', t: 'Maiores partidos', y: '2006', d: 'Partido Liberal, de direita, é o partido da família Bolsonaro. Elegeu a maior bancada da Câmara em 2026, com 121 deputados.', w: 'Partido Liberal (2006)' },
-  { n: 'União Brasil', t: 'Centrão', y: '2022', d: 'Fusão do DEM com o PSL. De centro-direita, tem ministérios e muitos prefeitos pelo país.', w: 'União Brasil' },
+  { n: 'União Brasil', t: 'Centrão', y: '2022', d: 'Fusão do DEM com o PSL. De centro-direita, forma com o PP a federação União Progressista e tem muitos prefeitos pelo país.', w: 'União Brasil' },
   { n: 'PP', t: 'Centrão', y: '1995', d: 'Progressistas, herdeiro da Arena, da ditadura, é um dos partidos mais influentes do Centrão.', w: 'Progressistas' },
   { n: 'Republicanos', t: 'Centrão', y: '2005', d: 'Ligado à Igreja Universal e com forte presença evangélica. Inclui Tarcísio de Freitas, reeleito governador de São Paulo em 2026.', w: 'Republicanos (Brasil)' },
   { n: 'MDB', t: 'Centrão', y: '1980', d: 'Herdeiro da oposição consentida na ditadura, está no poder com quase todos os presidentes desde a redemocratização.', w: 'Movimento Democrático Brasileiro' },
@@ -988,7 +988,7 @@ fontes: {
   paixoes: [['IBGE: esporte e atividade física (PNAD 2015)', 'https://educa.ibge.gov.br/jovens/materias-especiais/19051-pnad-esportes-2015-pratica-de-esportes-e-atividades-fisicas.html'], ['Datafolha via Tribuna de Jundiaí', 'https://tribunadejundiai.com.br/mais/esportes/interesse-do-brasil-pelo-futebol-cai-aponta-datafolha/'], ['Digital 2026: Brasil', 'https://datareportal.com/reports/digital-2026-brazil'], ['Fenabrave via Monitor Mercantil', 'https://monitormercantil.com.br/carros-mais-vendidos-em-2025-strada-lidera-onix-despenca-e-argo-surpreende/'], ['Guinness sobre o Réveillon do Rio, via Jovem Pan', 'https://jovempan.com.br/brasil/reveillon-do-rio-janeiro-e-reconhecido-como-o-maior-do-mundo-pelo-guinness-book/'], ['CNN Brasil: cerveja', 'https://www.cnnbrasil.com.br/viagemegastronomia/viagem/dia-internacional-da-cerveja-brasil-tem-mais-de-1-500-cervejarias-registradas/'], ['Bloomberg Línea: o caramelo', 'https://www.bloomberglinea.com.br/estilo-de-vida/da-publicidade-a-netflix-como-o-vira-lata-caramelo-se-tornou-estrela-comercial/']],
   telas: [['Ancine', 'https://www.gov.br/ancine']],
   comida: [['Iphan: patrimônio imaterial', 'https://www.gov.br/iphan']],
-  recordes: [['Inpe', 'https://www.gov.br/inpe'], ['Itaipu Binacional', 'https://www.itaipu.gov.br'], ['Slave Voyages', 'https://www.slavevoyages.org'], ['ONU: World Urbanization Prospects 2025', 'https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025']],
+  recordes: [['Inpe', 'https://www.gov.br/inpe'], ['Itaipu Binacional', 'https://www.itaipu.gov.br'], ['Slave Voyages', 'https://www.slavevoyages.org'], ['ONU: World Urbanization Prospects 2025', 'https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025'], ['Worldometer: PIB por pessoa, dados do FMI (2026)', 'https://www.worldometers.info/es/pib/pib-per-capita/?region=latin-america-and-the-caribbean&year=2026&metric=nominal']],
   curiosidades: [['IBGE: Censo 2022', 'https://censo2022.ibge.gov.br']],
   natureza: [['ICMBio', 'https://www.gov.br/icmbio'], ['Instituto Socioambiental', 'https://www.socioambiental.org']],
   cidades: [['IBGE: Censo 2022', 'https://censo2022.ibge.gov.br']],

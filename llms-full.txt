@@ -1,6 +1,6 @@
 # Brazilian Culture: full content
 
-Everything in the guide at https://brazilianculture.biblioverse.org/ as plain Markdown, stop by stop, with a link to each page. Content updated November 2026.
+Everything in the guide at https://brazilianculture.biblioverse.org/ as plain Markdown, stop by stop, with a link to each page. Content updated December 2026.
 
 ## Famous Brazilians
 
@@ -10,7 +10,7 @@ https://brazilianculture.biblioverse.org/famous-brazilians.html
 ### Famous worldwide
 
 - **Pelé**: (Sport) The King of Football. The only player to win three World Cups (1958, 1962 and 1970), he turned the number 10 shirt into a legend. Died in 2022.
-- **Marta**: (Sport) Six-time FIFA World Player of the Year and the top scorer in World Cup history, men or women, with 17 goals.
+- **Marta**: (Sport) Six-time FIFA World Player of the Year and the top scorer in Women’s World Cup history, with 17 goals.
 - **Ayrton Senna**: (Sport) Three-time Formula 1 world champion (1988, 1990 and 1991). He died at Imola in 1994 and the whole country stopped for his funeral. He is still a hero to people who never saw him race.
 - **Ronaldo**: (Sport) World champion in 1994 and 2002, when he scored both goals in the final. Twice FIFA’s best player in the world, he came back from injuries that would have ended any other career.
 - **Ronaldinho**: (Sport) The smile and the dribbling of Barcelona. A World Cup winner in 2002 and Ballon d’Or in 2005, he even got a standing ovation from Real Madrid fans at the Bernabéu.
@@ -336,7 +336,7 @@ https://brazilianculture.biblioverse.org/brands.html
 - **Guaraná Antarctica**: (Drinks · 1921) The soft drink Brazilians pack in their suitcases. It comes from guaraná, an Amazon fruit used by Indigenous people for centuries.
 - **Brahma and AmBev**: (Drinks · 1888) From a 19th-century Rio brewery to AmBev, the basis of what became AB InBev, the world’s largest brewer, under Brazilian management.
 - **JBS**: (Food · 1953) From a butcher’s in Anápolis to the world’s largest meat processor. A target of environmental criticism and at the centre of a big political scandal in 2017.
-- **Sadia and Perdigão**: (Food · 1944) Cold cuts and frozen food brands that merged in 2009 to form BRF, a major global chicken exporter.
+- **Sadia and Perdigão**: (Food · 1944) Cold cuts and frozen food brands that merged in 2009 to form BRF, a major chicken exporter. In 2025 Marfrig took over BRF and became MBRF.
 - **Globo**: (Media · 1965) One of the world’s largest media groups. For decades it set the telenovelas, the news and the national taste.
 - **Melissa**: (Fashion · 1979) The plastic sandal that smells of bubble gum. It has collaborated with Vivienne Westwood and has galleries in London and New York.
 - **Osklen**: (Fashion · 1989) Oskar Metsavaht’s Rio label, which dresses the world in the Brazilian beach lifestyle.
@@ -449,7 +449,7 @@ https://brazilianculture.biblioverse.org/inventions.html
 - **Ethanol and Proálcool**: (Inventions · 1975) After the oil crisis, Brazil bet on sugarcane alcohol as fuel. That led to the flex-fuel car (2003), now most of the national fleet.
 - **Farming the Cerrado**: (Science · 1973) Embrapa adapted acidic soils and crops to the Cerrado savanna, making Brazil an agricultural power, at a high environmental cost.
 - **A geography of the Amazon**: (Science · 1990) Bertha Becker showed the forest is also urban and political and influenced sustainable development plans for the region.
-- **The electronic ballot box**: (Inventions · 1996) General elections have been 100% electronic since 2000, with results within hours, even with 158 million voters.
+- **The electronic ballot box**: (Inventions · 1996) General elections have been 100% electronic since 2000, with results within hours, even with 158.7 million voters.
 - **A Fields Medal**: (Science · 2014) Artur Avila, from Rio and trained at IMPA, won the “Nobel of mathematics”, the first for Latin America.
 - **Pix**: (Inventions · 2020) The Central Bank’s free instant payment system. It’s now a case study around the world: even the popcorn seller takes it.
 - **Sequencing the coronavirus**: (Science · 2020) Jaqueline Goes de Jesus and Ester Sabino sequenced the virus 48 hours after the country’s first case.
@@ -714,7 +714,7 @@ https://brazilianculture.biblioverse.org/records.html
 - **The greatest biodiversity**: (Nature · 1st) Brazil has the world’s greatest biological diversity, with around 20% of the planet’s species across six biomes.
 - **Largest coffee producer**: (Economy · 1st) Since the 19th century, around a third of the world’s coffee has come from Brazil, which also leads in orange juice and soybeans.
 - **Itaipu**: (Engineering · 14 GW) Shared with Paraguay, this is the hydroelectric dam with the highest total output in history and it was the world’s largest until China’s Three Gorges.
-- **The largest Carnival bloc**: (Culture · 2m+) Recife’s Galo da Madrugada entered the Guinness World Records in 1995 and regularly draws over 2 million people on Carnival Saturday.
+- **The largest Carnival bloc**: (Culture · 2m+) Recife’s Galo da Madrugada entered the Guinness World Records in 1994 and regularly draws over 2 million people on Carnival Saturday.
 - **The biggest football crowd**: (Sport · 199,000) The estimated attendance at the 1950 World Cup defeat to Uruguay in the Maracanã, the “Maracanazo”. No World Cup match has seen so many people since.
 - **The Lençóis Maranhenses**: (Nature · 1,550 km²) White dunes with rainwater lagoons, a rare phenomenon. A UNESCO World Heritage natural site since 2024.
 - **The largest Japanese community**: (People · 2 million) Brazil has the largest population of Japanese descent outside Japan, ever since the ship Kasato Maru in 1908.
@@ -722,10 +722,10 @@ https://brazilianculture.biblioverse.org/records.html
 - **The world’s largest cashew tree**: (Nature · 8,500 m²) In Pirangi do Norte, Rio Grande do Norte, a mutation made the branches take root, forming a giant canopy from a single tree.
 - **One of the most unequal countries**: (Economy · Top 10) No disguising it: Brazil is always among the most unequal countries in the world, with income highly concentrated at the top.
 - **The largest Lebanese community**: (People · 3 to 10m) It’s often cited as the largest outside Lebanon, perhaps bigger than the population of Lebanon itself. But there’s no official count: estimates range from 3 to 10 million descendants.
-- **South America’s largest economy**: (Economy · 1st) Brazil has the continent’s biggest GDP, but it isn’t the richest per person: on that measure it’s behind Guyana, Uruguay and Chile.
-- **São Paulo against the world’s biggest cities**: (People · 21m) Greater São Paulo has around 21 million people and is among the world’s largest, but far from the top: according to the UN in 2025, the most populous city is Jakarta, with about 42 million, twice as many.
+- **South America’s largest economy**: (Economy · 1st) Brazil has the continent’s biggest GDP, but it isn’t the richest per person: on that measure it’s behind Guyana, Uruguay, Chile and Argentina.
+- **São Paulo against the world’s biggest cities**: (People · 18.9m) According to the UN in 2025, São Paulo has 18.9 million people and is the largest city in the Americas, but far from the top: the most populous is Jakarta, with about 42 million, more than twice as many.
 
-Sources: [INPE](https://www.gov.br/inpe); [Itaipu Binacional](https://www.itaipu.gov.br); [Slave Voyages](https://www.slavevoyages.org); [UN: World Urbanization Prospects 2025](https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025)
+Sources: [INPE](https://www.gov.br/inpe); [Itaipu Binacional](https://www.itaipu.gov.br); [Slave Voyages](https://www.slavevoyages.org); [UN: World Urbanization Prospects 2025](https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025); [Worldometer: GDP per person, IMF data (2026)](https://www.worldometers.info/es/pib/pib-per-capita/?region=latin-america-and-the-caribbean&year=2026&metric=nominal)
 
 ## Fun facts
 
@@ -864,7 +864,7 @@ https://brazilianculture.biblioverse.org/places.html
 - **Ouro Preto**: (Monuments · MG) The gold rush city of Aleijadinho’s baroque, with steep streets and churches. Brazil’s first UNESCO World Heritage site.
 - **Basilica of Aparecida**: (Monuments · SP) The shrine of the patron saint and one of the world’s largest Catholic temples. It receives millions of pilgrims a year.
 - **National Congress**: (Buildings · DF) Two towers, one concave dome and one convex: the symbol of Niemeyer’s architecture and of power.
-- **Amazon Theatre**: (Buildings · AM) An 1896 opera house built with rubber money in Manaus, using materials brought from Europe.
+- **Amazon Theatre**: (Buildings · AM) An 1896 opera house built with rubber money in Manaus, using materials brought from Europe. A UNESCO World Heritage site since 2026, together with Theatro da Paz in Belém.
 - **MASP**: (Buildings · SP) Lina Bo Bardi’s suspended building on Avenida Paulista, with a record free span for its time and the most important art collection in South America.
 - **Museum of Tomorrow**: (Buildings · RJ) By Santiago Calatrava, in Rio’s port zone, revamped for the 2016 Games.
 - **Inhotim**: (Buildings · MG) A botanical park with open-air contemporary art, among the largest of its kind in the world, near Belo Horizonte.
@@ -963,8 +963,8 @@ https://brazilianculture.biblioverse.org/politics-and-economy.html
 - **GDP per person**: (Wealth · US$12,000) A middle income, far from rich countries and very uneven between regions.
 - **Minimum wage**: (Work · R$1,621) Monthly amount since January 2026.
 - **Interest rate**: (Money · 13.75%) The Selic rate, set in September 2026, among the highest in the world.
-- **People**: (People · 213m) IBGE’s estimate for 2025. With fewer births, the population is expected to begin shrinking in about 15 years.
-- **Unemployment**: (Work · About 5.5%) In 2026 the rate has been close to 5.4%, among the lowest since IBGE’s series began in 2012.
+- **People**: (People · 214m) IBGE’s estimate for 2026. With fewer births, the population is expected to begin shrinking in about 15 years.
+- **Unemployment**: (Work · 5.1%) Rate for the three months to October 2026, matching the lowest in IBGE’s series, which began in 2012.
 
 ### Where the money comes from
 
@@ -973,7 +973,7 @@ https://brazilianculture.biblioverse.org/politics-and-economy.html
 - **Iron ore**: (Exports) Carajás, in Pará, and Minas Gerais supply steel mills around the world, with China the main destination.
 - **Services and tourism**: (At home) Over two-thirds of GDP comes from services. Tourism is growing but still far from its potential for a country this size.
 - **Clean energy**: (At home) Hydro, wind in the Northeast, solar and ethanol. The electricity mix is among the most renewable in the world.
-- **Informal work**: (Cost of living) Almost 40% of workers have no formal contract. The famous “bico”, or side hustle, keeps many families going, with no pension.
+- **Informal work**: (Cost of living) About 37.5% of workers are in informal jobs, according to IBGE (third quarter of 2026). The famous “bico”, or side hustle, keeps many families going, with no pension.
 - **A complicated tax system**: (Cost of living) Many taxes, high on consumption and low on the income of the rich. The 2023 reform started a transition running until 2033.
 - **Bolsa Família**: (At home) Created in 2003, it transfers income to poor families with children in school, and is a global reference in fighting hunger.
 
@@ -992,7 +992,7 @@ https://brazilianculture.biblioverse.org/politics-and-economy.html
 
 - **PT**: (Largest parties · 1980) The Workers’ Party, on the left, grew out of the ABC union movement with Lula. It governed from 2003 to 2016 and returned in 2023.
 - **PL**: (Largest parties · 2006) The Liberal Party, on the right, is the party of the Bolsonaro family. It elected the largest bench in the Chamber in 2026, with 121 deputies.
-- **União Brasil**: (Centrão · 2022) A merger of DEM and PSL. Centre-right, with ministries and many mayors around the country.
+- **União Brasil**: (Centrão · 2022) A merger of DEM and PSL. Centre-right, it forms the União Progressista federation with PP and has many mayors around the country.
 - **PP**: (Centrão · 1995) The Progressistas, heirs to the dictatorship’s Arena party, are among the most influential parties in the Centrão.
 - **Republicanos**: (Centrão · 2005) Linked to the Universal Church and with a strong evangelical base. It includes Tarcísio de Freitas, re-elected governor of São Paulo in 2026.
 - **MDB**: (Centrão · 1980) Heir to the tolerated opposition under the dictatorship, it has been in power with nearly every president since democracy returned.

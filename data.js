@@ -4,12 +4,12 @@
    w = Wikipedia search term (optional; defaults to the name) */
 window.BC = {
 
-updated: 'November 2026',
+updated: 'December 2026',
 
 /* ============ FAMOUS BRAZILIANS ============ */
 famosos: [
   { n: 'Pelé', t: 'Sport', d: 'The King of Football. The only player to win three World Cups (1958, 1962 and 1970), he turned the number 10 shirt into a legend. Died in 2022.' },
-  { n: 'Marta', t: 'Sport', d: 'Six-time FIFA World Player of the Year and the top scorer in World Cup history, men or women, with 17 goals.', w: 'Marta (footballer)' },
+  { n: 'Marta', t: 'Sport', d: 'Six-time FIFA World Player of the Year and the top scorer in Women’s World Cup history, with 17 goals.', w: 'Marta (footballer)' },
   { n: 'Ayrton Senna', t: 'Sport', d: 'Three-time Formula 1 world champion (1988, 1990 and 1991). He died at Imola in 1994 and the whole country stopped for his funeral. He is still a hero to people who never saw him race.' },
   { n: 'Ronaldo', t: 'Sport', d: 'World champion in 1994 and 2002, when he scored both goals in the final. Twice FIFA’s best player in the world, he came back from injuries that would have ended any other career.', w: 'Ronaldo (Brazilian footballer)' },
   { n: 'Ronaldinho', t: 'Sport', d: 'The smile and the dribbling of Barcelona. A World Cup winner in 2002 and Ballon d’Or in 2005, he even got a standing ovation from Real Madrid fans at the Bernabéu.' },
@@ -307,7 +307,7 @@ marcas: [
   { n: 'Guaraná Antarctica', t: 'Drinks', y: '1921', d: 'The soft drink Brazilians pack in their suitcases. It comes from guaraná, an Amazon fruit used by Indigenous people for centuries.' },
   { n: 'Brahma and AmBev', t: 'Drinks', y: '1888', d: 'From a 19th-century Rio brewery to AmBev, the basis of what became AB InBev, the world’s largest brewer, under Brazilian management.', w: 'Ambev' },
   { n: 'JBS', t: 'Food', y: '1953', d: 'From a butcher’s in Anápolis to the world’s largest meat processor. A target of environmental criticism and at the centre of a big political scandal in 2017.' },
-  { n: 'Sadia and Perdigão', t: 'Food', y: '1944', d: 'Cold cuts and frozen food brands that merged in 2009 to form BRF, a major global chicken exporter.', w: 'BRF S.A.' },
+  { n: 'Sadia and Perdigão', t: 'Food', y: '1944', d: 'Cold cuts and frozen food brands that merged in 2009 to form BRF, a major chicken exporter. In 2025 Marfrig took over BRF and became MBRF.', w: 'BRF S.A.' },
   { n: 'Globo', t: 'Media', y: '1965', d: 'One of the world’s largest media groups. For decades it set the telenovelas, the news and the national taste.', w: 'TV Globo' },
   { n: 'Melissa', t: 'Fashion', y: '1979', d: 'The plastic sandal that smells of bubble gum. It has collaborated with Vivienne Westwood and has galleries in London and New York.', wk: '' },
   { n: 'Osklen', t: 'Fashion', y: '1989', d: 'Oskar Metsavaht’s Rio label, which dresses the world in the Brazilian beach lifestyle.', wk: '' },
@@ -391,7 +391,7 @@ invencoes: [
   { n: 'Ethanol and Proálcool', t: 'Inventions', y: '1975', d: 'After the oil crisis, Brazil bet on sugarcane alcohol as fuel. That led to the flex-fuel car (2003), now most of the national fleet.', w: 'Ethanol fuel in Brazil' },
   { n: 'Farming the Cerrado', t: 'Science', y: '1973', d: 'Embrapa adapted acidic soils and crops to the Cerrado savanna, making Brazil an agricultural power, at a high environmental cost.', w: 'Embrapa' },
   { n: 'A geography of the Amazon', t: 'Science', y: '1990', d: 'Bertha Becker showed the forest is also urban and political and influenced sustainable development plans for the region.', w: 'Bertha Becker' },
-  { n: 'The electronic ballot box', t: 'Inventions', y: '1996', d: 'General elections have been 100% electronic since 2000, with results within hours, even with 158 million voters.', w: 'Electronic voting in Brazil' },
+  { n: 'The electronic ballot box', t: 'Inventions', y: '1996', d: 'General elections have been 100% electronic since 2000, with results within hours, even with 158.7 million voters.', w: 'Electronic voting in Brazil' },
   { n: 'A Fields Medal', t: 'Science', y: '2014', d: 'Artur Avila, from Rio and trained at IMPA, won the “Nobel of mathematics”, the first for Latin America.', w: 'Artur Avila' },
   { n: 'Pix', t: 'Inventions', y: '2020', d: 'The Central Bank’s free instant payment system. It’s now a case study around the world: even the popcorn seller takes it.', w: 'Pix (payment system)' },
   { n: 'Sequencing the coronavirus', t: 'Science', y: '2020', d: 'Jaqueline Goes de Jesus and Ester Sabino sequenced the virus 48 hours after the country’s first case.', w: 'Jaqueline Goes de Jesus' }
@@ -525,7 +525,7 @@ recordes: [
   { k: '1st', n: 'The greatest biodiversity', d: 'Brazil has the world’s greatest biological diversity, with around 20% of the planet’s species across six biomes.', t: 'Nature', w: 'Wildlife of Brazil' },
   { k: '1st', n: 'Largest coffee producer', d: 'Since the 19th century, around a third of the world’s coffee has come from Brazil, which also leads in orange juice and soybeans.', t: 'Economy', w: 'Coffee production in Brazil' },
   { k: '14 GW', n: 'Itaipu', d: 'Shared with Paraguay, this is the hydroelectric dam with the highest total output in history and it was the world’s largest until China’s Three Gorges.', t: 'Engineering', w: 'Itaipu Dam' },
-  { k: '2m+', n: 'The largest Carnival bloc', d: 'Recife’s Galo da Madrugada entered the Guinness World Records in 1995 and regularly draws over 2 million people on Carnival Saturday.', t: 'Culture', w: 'Galo da Madrugada' },
+  { k: '2m+', n: 'The largest Carnival bloc', d: 'Recife’s Galo da Madrugada entered the Guinness World Records in 1994 and regularly draws over 2 million people on Carnival Saturday.', t: 'Culture', w: 'Galo da Madrugada' },
   { k: '199,000', n: 'The biggest football crowd', d: 'The estimated attendance at the 1950 World Cup defeat to Uruguay in the Maracanã, the “Maracanazo”. No World Cup match has seen so many people since.', t: 'Sport', w: 'Uruguay v Brazil (1950 FIFA World Cup)' },
   { k: '1,550 km²', n: 'The Lençóis Maranhenses', d: 'White dunes with rainwater lagoons, a rare phenomenon. A UNESCO World Heritage natural site since 2024.', t: 'Nature', w: 'Lençóis Maranhenses National Park' },
   { k: '2 million', n: 'The largest Japanese community', d: 'Brazil has the largest population of Japanese descent outside Japan, ever since the ship Kasato Maru in 1908.', t: 'People', w: 'Japanese Brazilians' },
@@ -533,8 +533,8 @@ recordes: [
   { k: '8,500 m²', n: 'The world’s largest cashew tree', d: 'In Pirangi do Norte, Rio Grande do Norte, a mutation made the branches take root, forming a giant canopy from a single tree.', t: 'Nature', w: 'Cashew of Pirangi' },
   { k: 'Top 10', n: 'One of the most unequal countries', d: 'No disguising it: Brazil is always among the most unequal countries in the world, with income highly concentrated at the top.', t: 'Economy', w: 'Income inequality in Brazil' },
   { k: '3 to 10m', n: 'The largest Lebanese community', d: 'It’s often cited as the largest outside Lebanon, perhaps bigger than the population of Lebanon itself. But there’s no official count: estimates range from 3 to 10 million descendants.', t: 'People', w: 'Lebanese Brazilians' },
-  { k: '1st', n: 'South America’s largest economy', d: 'Brazil has the continent’s biggest GDP, but it isn’t the richest per person: on that measure it’s behind Guyana, Uruguay and Chile.', t: 'Economy', w: 'Economy of Brazil' },
-  { k: '21m', n: 'São Paulo against the world’s biggest cities', d: 'Greater São Paulo has around 21 million people and is among the world’s largest, but far from the top: according to the UN in 2025, the most populous city is Jakarta, with about 42 million, twice as many.', t: 'People', w: 'Greater São Paulo' }
+  { k: '1st', n: 'South America’s largest economy', d: 'Brazil has the continent’s biggest GDP, but it isn’t the richest per person: on that measure it’s behind Guyana, Uruguay, Chile and Argentina.', t: 'Economy', w: 'Economy of Brazil' },
+  { k: '18.9m', n: 'São Paulo against the world’s biggest cities', d: 'According to the UN in 2025, São Paulo has 18.9 million people and is the largest city in the Americas, but far from the top: the most populous is Jakarta, with about 42 million, more than twice as many.', t: 'People', w: 'Greater São Paulo' }
 ],
 
 /* ============ FUN FACTS ============ */
@@ -648,7 +648,7 @@ lugares: [
   { n: 'Ouro Preto', t: 'Monuments', y: 'MG', d: 'The gold rush city of Aleijadinho’s baroque, with steep streets and churches. Brazil’s first UNESCO World Heritage site.' },
   { n: 'Basilica of Aparecida', t: 'Monuments', y: 'SP', d: 'The shrine of the patron saint and one of the world’s largest Catholic temples. It receives millions of pilgrims a year.', w: 'Basilica of the National Shrine of Our Lady of Aparecida' },
   { n: 'National Congress', t: 'Buildings', y: 'DF', d: 'Two towers, one concave dome and one convex: the symbol of Niemeyer’s architecture and of power.', w: 'National Congress of Brazil' },
-  { n: 'Amazon Theatre', t: 'Buildings', y: 'AM', d: 'An 1896 opera house built with rubber money in Manaus, using materials brought from Europe.' },
+  { n: 'Amazon Theatre', t: 'Buildings', y: 'AM', d: 'An 1896 opera house built with rubber money in Manaus, using materials brought from Europe. A UNESCO World Heritage site since 2026, together with Theatro da Paz in Belém.' },
   { n: 'MASP', t: 'Buildings', y: 'SP', d: 'Lina Bo Bardi’s suspended building on Avenida Paulista, with a record free span for its time and the most important art collection in South America.', w: 'São Paulo Museum of Art' },
   { n: 'Museum of Tomorrow', t: 'Buildings', y: 'RJ', d: 'By Santiago Calatrava, in Rio’s port zone, revamped for the 2016 Games.' },
   { n: 'Inhotim', t: 'Buildings', y: 'MG', d: 'A botanical park with open-air contemporary art, among the largest of its kind in the world, near Belo Horizonte.' },
@@ -702,8 +702,8 @@ econ: [
   { k: 'US$12,000', n: 'GDP per person', d: 'A middle income, far from rich countries and very uneven between regions.', t: 'Wealth' },
   { k: 'R$1,621', n: 'Minimum wage', d: 'Monthly amount since January 2026.', t: 'Work' },
   { k: '13.75%', n: 'Interest rate', d: 'The Selic rate, set in September 2026, among the highest in the world.', t: 'Money' },
-  { k: '213m', n: 'People', d: 'IBGE’s estimate for 2025. With fewer births, the population is expected to begin shrinking in about 15 years.', t: 'People' },
-  { k: 'About 5.5%', n: 'Unemployment', d: 'In 2026 the rate has been close to 5.4%, among the lowest since IBGE’s series began in 2012.', t: 'Work' }
+  { k: '214m', n: 'People', d: 'IBGE’s estimate for 2026. With fewer births, the population is expected to begin shrinking in about 15 years.', t: 'People' },
+  { k: '5.1%', n: 'Unemployment', d: 'Rate for the three months to October 2026, matching the lowest in IBGE’s series, which began in 2012.', t: 'Work' }
 ],
 economia: [
   { n: 'Agribusiness', t: 'Exports', d: 'Soybeans, beef, chicken, coffee, sugar, orange juice. Brazil is one of the world’s largest food exporters and agribusiness is the heart of its exports.', w: 'Agriculture in Brazil' },
@@ -711,7 +711,7 @@ economia: [
   { n: 'Iron ore', t: 'Exports', d: 'Carajás, in Pará, and Minas Gerais supply steel mills around the world, with China the main destination.', w: 'Mining in Brazil' },
   { n: 'Services and tourism', t: 'At home', d: 'Over two-thirds of GDP comes from services. Tourism is growing but still far from its potential for a country this size.', w: 'Economy of Brazil' },
   { n: 'Clean energy', t: 'At home', d: 'Hydro, wind in the Northeast, solar and ethanol. The electricity mix is among the most renewable in the world.', w: 'Energy in Brazil' },
-  { n: 'Informal work', t: 'Cost of living', d: 'Almost 40% of workers have no formal contract. The famous “bico”, or side hustle, keeps many families going, with no pension.', w: 'Informal economy' },
+  { n: 'Informal work', t: 'Cost of living', d: 'About 37.5% of workers are in informal jobs, according to IBGE (third quarter of 2026). The famous “bico”, or side hustle, keeps many families going, with no pension.', w: 'Informal economy' },
   { n: 'A complicated tax system', t: 'Cost of living', d: 'Many taxes, high on consumption and low on the income of the rich. The 2023 reform started a transition running until 2033.', w: 'Taxation in Brazil' },
   { n: 'Bolsa Família', t: 'At home', d: 'Created in 2003, it transfers income to poor families with children in school, and is a global reference in fighting hunger.', w: 'Bolsa Família' }
 ],
@@ -728,7 +728,7 @@ magnatas: [
 partidos: [
   { n: 'PT', t: 'Largest parties', y: '1980', d: 'The Workers’ Party, on the left, grew out of the ABC union movement with Lula. It governed from 2003 to 2016 and returned in 2023.', w: 'Workers’ Party (Brazil)' },
   { n: 'PL', t: 'Largest parties', y: '2006', d: 'The Liberal Party, on the right, is the party of the Bolsonaro family. It elected the largest bench in the Chamber in 2026, with 121 deputies.', w: 'Liberal Party (Brazil, 2006)' },
-  { n: 'União Brasil', t: 'Centrão', y: '2022', d: 'A merger of DEM and PSL. Centre-right, with ministries and many mayors around the country.' },
+  { n: 'União Brasil', t: 'Centrão', y: '2022', d: 'A merger of DEM and PSL. Centre-right, it forms the União Progressista federation with PP and has many mayors around the country.' },
   { n: 'PP', t: 'Centrão', y: '1995', d: 'The Progressistas, heirs to the dictatorship’s Arena party, are among the most influential parties in the Centrão.', w: 'Progressistas' },
   { n: 'Republicanos', t: 'Centrão', y: '2005', d: 'Linked to the Universal Church and with a strong evangelical base. It includes Tarcísio de Freitas, re-elected governor of São Paulo in 2026.', w: 'Republicans (Brazil)' },
   { n: 'MDB', t: 'Centrão', y: '1980', d: 'Heir to the tolerated opposition under the dictatorship, it has been in power with nearly every president since democracy returned.', w: 'Brazilian Democratic Movement' },
@@ -988,7 +988,7 @@ fontes: {
   paixoes: [['IBGE: sport and physical activity (PNAD 2015)', 'https://educa.ibge.gov.br/jovens/materias-especiais/19051-pnad-esportes-2015-pratica-de-esportes-e-atividades-fisicas.html'], ['Datafolha via Tribuna de Jundiaí', 'https://tribunadejundiai.com.br/mais/esportes/interesse-do-brasil-pelo-futebol-cai-aponta-datafolha/'], ['Digital 2026: Brazil', 'https://datareportal.com/reports/digital-2026-brazil'], ['Fenabrave via Monitor Mercantil', 'https://monitormercantil.com.br/carros-mais-vendidos-em-2025-strada-lidera-onix-despenca-e-argo-surpreende/'], ['Guinness on Rio’s New Year, via Jovem Pan', 'https://jovempan.com.br/brasil/reveillon-do-rio-janeiro-e-reconhecido-como-o-maior-do-mundo-pelo-guinness-book/'], ['CNN Brasil: Brazilian beer', 'https://www.cnnbrasil.com.br/viagemegastronomia/viagem/dia-internacional-da-cerveja-brasil-tem-mais-de-1-500-cervejarias-registradas/'], ['Bloomberg Línea: the caramelo', 'https://www.bloomberglinea.com.br/estilo-de-vida/da-publicidade-a-netflix-como-o-vira-lata-caramelo-se-tornou-estrela-comercial/']],
   telas: [['Ancine', 'https://www.gov.br/ancine']],
   comida: [['Iphan: intangible heritage', 'https://www.gov.br/iphan']],
-  recordes: [['INPE', 'https://www.gov.br/inpe'], ['Itaipu Binacional', 'https://www.itaipu.gov.br'], ['Slave Voyages', 'https://www.slavevoyages.org'], ['UN: World Urbanization Prospects 2025', 'https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025']],
+  recordes: [['INPE', 'https://www.gov.br/inpe'], ['Itaipu Binacional', 'https://www.itaipu.gov.br'], ['Slave Voyages', 'https://www.slavevoyages.org'], ['UN: World Urbanization Prospects 2025', 'https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025'], ['Worldometer: GDP per person, IMF data (2026)', 'https://www.worldometers.info/es/pib/pib-per-capita/?region=latin-america-and-the-caribbean&year=2026&metric=nominal']],
   curiosidades: [['IBGE: 2022 Census', 'https://censo2022.ibge.gov.br']],
   natureza: [['ICMBio', 'https://www.gov.br/icmbio'], ['Instituto Socioambiental', 'https://www.socioambiental.org']],
   cidades: [['IBGE: 2022 Census', 'https://censo2022.ibge.gov.br']],

@@ -1,6 +1,6 @@
 # Cultura Brasileira: conteúdo completo
 
-Todo o guia de https://brazilianculture.biblioverse.org/pt/ em Markdown simples, parada por parada, com o link de cada página. Conteúdo atualizado em novembro de 2026.
+Todo o guia de https://brazilianculture.biblioverse.org/pt/ em Markdown simples, parada por parada, com o link de cada página. Conteúdo atualizado em dezembro de 2026.
 
 ## Famosos
 
@@ -10,7 +10,7 @@ https://brazilianculture.biblioverse.org/pt/famosos.html
 ### Famosos no mundo
 
 - **Pelé**: (Esporte) O Rei do Futebol. Único jogador campeão de três Copas do Mundo (1958, 1962 e 1970), fez o número 10 virar lenda. Morreu em 2022.
-- **Marta**: (Esporte) Seis vezes eleita a melhor jogadora do mundo pela FIFA e maior artilheira da história das Copas, entre homens e mulheres, com 17 gols.
+- **Marta**: (Esporte) Seis vezes eleita a melhor jogadora do mundo pela FIFA e maior artilheira da história das Copas femininas, com 17 gols.
 - **Ayrton Senna**: (Esporte) Tricampeão de Fórmula 1 (1988, 1990 e 1991). Morreu em Ímola, em 1994, e o país parou para o enterro. Até hoje, é o herói de quem nem o viu correr.
 - **Ronaldo Fenômeno**: (Esporte) Campeão do mundo em 1994 e 2002, quando fez os dois gols da final. Duas vezes melhor do mundo pela FIFA, voltou de lesões graves que encerrariam qualquer carreira.
 - **Ronaldinho Gaúcho**: (Esporte) O sorriso e os dribles do Barcelona. Campeão do mundo em 2002, ganhou a Bola de Ouro em 2005 e foi aplaudido de pé pela torcida do Real Madrid no Bernabéu.
@@ -336,7 +336,7 @@ https://brazilianculture.biblioverse.org/pt/marcas.html
 - **Guaraná Antarctica**: (Bebidas · 1921) O refrigerante que os brasileiros levam na mala. Vem do guaraná, fruto da Amazônia cujo uso indígena é ancestral.
 - **Brahma e AmBev**: (Bebidas · 1888) Da cervejaria carioca do século 19 à AmBev, base do que virou a AB InBev, a maior cervejaria do mundo, sob comando de brasileiros.
 - **JBS**: (Alimentos · 1953) Do açougue em Anápolis à maior processadora de carnes do mundo. Mira de críticas ambientais e centro de um grande escândalo político em 2017.
-- **Sadia e Perdigão**: (Alimentos · 1944) Marcas de frios e congelados que se uniram em 2009 para formar a BRF, grande exportadora mundial de frango.
+- **Sadia e Perdigão**: (Alimentos · 1944) Marcas de frios e congelados que se uniram em 2009 para formar a BRF, grande exportadora de frango. Em 2025, a Marfrig incorporou a BRF e virou MBRF.
 - **Globo**: (Mídia · 1965) Um dos maiores grupos de mídia do mundo. Por décadas, ditou as novelas, o noticiário e o gosto nacional.
 - **Melissa**: (Moda · 1979) A sandália de plástico com cheiro de chiclete. Fez collab com Vivienne Westwood e tem galerias em Londres e Nova York.
 - **Osklen**: (Moda · 1989) A marca carioca de Oskar Metsavaht, que veste o jeito “lifestyle praia” brasileiro no mundo.
@@ -449,7 +449,7 @@ https://brazilianculture.biblioverse.org/pt/invencoes.html
 - **Etanol e Proálcool**: (Invenções · 1975) Depois da crise do petróleo, o Brasil apostou no álcool de cana como combustível. A aposta levou ao carro flex (2003), hoje a maioria da frota brasileira.
 - **Agricultura no Cerrado**: (Ciência · 1973) A Embrapa adaptou solo ácido e culturas ao Cerrado, transformando o Brasil em potência agrícola, com altos custos ambientais.
 - **Geografia da Amazônia**: (Ciência · 1990) Bertha Becker mostrou que a floresta é também urbana e política, e influenciou planos de desenvolvimento sustentável da região.
-- **Urna eletrônica**: (Invenções · 1996) Eleições gerais 100% eletrônicas desde 2000, com resultado apurado em poucas horas, mesmo com um eleitorado de 158 milhões.
+- **Urna eletrônica**: (Invenções · 1996) Eleições gerais 100% eletrônicas desde 2000, com resultado apurado em poucas horas, mesmo com um eleitorado de 158,7 milhões.
 - **Medalha Fields**: (Ciência · 2014) Artur Avila, carioca formado no IMPA, ganhou o “Nobel da matemática”, o primeiro para a América Latina.
 - **Pix**: (Invenções · 2020) Sistema gratuito de pagamento instantâneo do Banco Central. Virou um caso de estudo no mundo: hoje até o pipoqueiro aceita.
 - **Genoma do coronavírus**: (Ciência · 2020) Jaqueline Goes de Jesus e Ester Sabino sequenciaram o vírus 48 horas depois do primeiro caso no país.
@@ -714,7 +714,7 @@ https://brazilianculture.biblioverse.org/pt/recordes.html
 - **A maior biodiversidade**: (Natureza · 1º) O Brasil é o país com maior diversidade biológica do mundo, com cerca de 20% das espécies do planeta, em seis biomas.
 - **Maior produtor de café**: (Economia · 1º) Desde o século 19, cerca de um terço do café do mundo sai do Brasil, que lidera também em suco de laranja e soja.
 - **Itaipu**: (Engenharia · 14 GW) Binacional com o Paraguai, é a hidrelétrica que mais gerou energia acumulada na história e foi a maior do mundo até a chinesa Três Gargantas.
-- **O maior bloco de Carnaval**: (Cultura · 2 mi+) O Galo da Madrugada, no Recife, entrou no Guinness em 1995 e costuma reunir mais de 2 milhões de pessoas no sábado de Zé Pereira.
+- **O maior bloco de Carnaval**: (Cultura · 2 mi+) O Galo da Madrugada, no Recife, entrou no Guinness em 1994 e costuma reunir mais de 2 milhões de pessoas no sábado de Zé Pereira.
 - **O maior público no futebol**: (Esporte · 199 mil) A estimativa de público na derrota para o Uruguai, no Maracanã, em 1950, o “Maracanazo”. Nunca mais se viu tanta gente num jogo de Copa.
 - **Os Lençóis Maranhenses**: (Natureza · 1.550 km²) Dunas brancas com lagoas de água da chuva, um fenômeno raro no mundo. Patrimônio Natural da Humanidade desde 2024.
 - **A maior comunidade japonesa**: (Gente · 2 milhões) O Brasil abriga a maior população de origem japonesa fora do Japão, desde o navio Kasato Maru, de 1908.
@@ -722,10 +722,10 @@ https://brazilianculture.biblioverse.org/pt/recordes.html
 - **O maior cajueiro do mundo**: (Natureza · 8.500 m²) Em Pirangi do Norte (RN), uma mutação fez os galhos enraizarem e formarem uma copa enorme, com apenas uma árvore.
 - **Um dos países mais desiguais**: (Economia · Top 10) Sem disfarce: o Brasil está sempre entre os países de maior desigualdade do mundo, com renda muito concentrada no topo.
 - **A maior comunidade libanesa**: (Gente · 3 a 10 mi) É citada como a maior fora do Líbano, talvez maior que a população do próprio país. Mas não há contagem oficial: as estimativas vão de 3 a 10 milhões de descendentes.
-- **A maior economia da América do Sul**: (Economia · 1ª) O Brasil é o país de maior PIB do continente, mas não o mais rico por pessoa: nesse critério, fica atrás de Guiana, Uruguai e Chile.
-- **São Paulo frente às maiores cidades**: (Gente · 21 mi) A Grande São Paulo tem cerca de 21 milhões de pessoas e está entre as maiores do mundo, mas longe do topo: pela ONU, em 2025, a mais populosa é Jacarta, com cerca de 42 milhões, o dobro.
+- **A maior economia da América do Sul**: (Economia · 1ª) O Brasil é o país de maior PIB do continente, mas não o mais rico por pessoa: nesse critério, fica atrás de Guiana, Uruguai, Chile e Argentina.
+- **São Paulo frente às maiores cidades**: (Gente · 18,9 mi) Pela ONU, em 2025, São Paulo tem 18,9 milhões de pessoas e é a maior cidade das Américas, mas longe do topo: a mais populosa é Jacarta, com cerca de 42 milhões, mais que o dobro.
 
-Fontes: [Inpe](https://www.gov.br/inpe); [Itaipu Binacional](https://www.itaipu.gov.br); [Slave Voyages](https://www.slavevoyages.org); [ONU: World Urbanization Prospects 2025](https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025)
+Fontes: [Inpe](https://www.gov.br/inpe); [Itaipu Binacional](https://www.itaipu.gov.br); [Slave Voyages](https://www.slavevoyages.org); [ONU: World Urbanization Prospects 2025](https://www.un.org/development/desa/pd/content/launch-world-urbanization-prospects-2025); [Worldometer: PIB por pessoa, dados do FMI (2026)](https://www.worldometers.info/es/pib/pib-per-capita/?region=latin-america-and-the-caribbean&year=2026&metric=nominal)
 
 ## Curiosidades
 
@@ -864,7 +864,7 @@ https://brazilianculture.biblioverse.org/pt/lugares.html
 - **Ouro Preto**: (Monumentos · MG) A cidade do ciclo do ouro e do barroco de Aleijadinho, com ladeiras e igrejas. Primeiro lugar brasileiro tombado pela Unesco.
 - **Basílica de Aparecida**: (Monumentos · SP) Santuário da padroeira e um dos maiores templos católicos do mundo. Recebe milhões de romeiros a cada ano.
 - **Congresso Nacional**: (Edifícios · DF) Duas torres, uma cúpula côncava e uma convexa: o símbolo da arquitetura de Niemeyer e do poder.
-- **Teatro Amazonas**: (Edifícios · AM) Ópera de 1896, construída com o dinheiro da borracha em Manaus, com material vindo da Europa.
+- **Teatro Amazonas**: (Edifícios · AM) Ópera de 1896, construída com o dinheiro da borracha em Manaus, com material vindo da Europa. Patrimônio Mundial da Unesco desde 2026, com o Theatro da Paz, de Belém.
 - **MASP**: (Edifícios · SP) O prédio suspenso de Lina Bo Bardi na Avenida Paulista, com o maior vão livre do tipo em sua época e o mais importante acervo da América do Sul.
 - **Museu do Amanhã**: (Edifícios · RJ) De Santiago Calatrava, na zona portuária do Rio, repaginada para os Jogos de 2016.
 - **Instituto Inhotim**: (Edifícios · MG) Um parque botânico com arte contemporânea ao ar livre, entre os maiores do mundo no gênero, perto de Belo Horizonte.
@@ -963,8 +963,8 @@ https://brazilianculture.biblioverse.org/pt/politica-e-economia.html
 - **PIB por pessoa**: (Riqueza · US$ 12 mil) Renda média, longe da dos países ricos, e muito desigual entre as regiões.
 - **Salário mínimo**: (Trabalho · R$ 1.621) Valor mensal desde janeiro de 2026.
 - **Taxa de juros**: (Dinheiro · 13,75%) A Selic, definida em setembro de 2026, entre as mais altas do mundo.
-- **Pessoas**: (Gente · 213 mi) Estimativa do IBGE para 2025. Com a queda dos nascimentos, a população deve começar a encolher em cerca de 15 anos.
-- **Desemprego**: (Trabalho · Cerca de 5,5%) Em 2026, a taxa ficou perto de 5,4%, nível dos mais baixos desde o início da série do IBGE, em 2012.
+- **Pessoas**: (Gente · 214 mi) Estimativa do IBGE para 2026. Com a queda dos nascimentos, a população deve começar a encolher em cerca de 15 anos.
+- **Desemprego**: (Trabalho · 5,1%) Taxa do trimestre até outubro de 2026, igual à menor da série do IBGE, iniciada em 2012.
 
 ### De onde vem o dinheiro
 
@@ -973,7 +973,7 @@ https://brazilianculture.biblioverse.org/pt/politica-e-economia.html
 - **Minério de ferro**: (Exportações) Carajás (PA) e Minas Gerais abastecem usinas no mundo inteiro, com a China como principal destino.
 - **Serviços e turismo**: (Internos) Mais de dois terços do PIB vêm de serviços. O turismo cresce, mas ainda longe do potencial de um país deste tamanho.
 - **Energia limpa**: (Internos) Hidrelétricas, eólica no Nordeste, solar e etanol. A matriz elétrica é uma das mais renováveis do mundo.
-- **Trabalho informal**: (Pesa no bolso) Quase 40% dos trabalhadores não têm carteira assinada. O famoso “bico” mantém muitas famílias, sem aposentadoria.
+- **Trabalho informal**: (Pesa no bolso) Cerca de 37,5% dos trabalhadores estão na informalidade, segundo o IBGE (terceiro trimestre de 2026). O famoso “bico” mantém muitas famílias, sem aposentadoria.
 - **Imposto complicado**: (Pesa no bolso) Muitos tributos, altos no consumo e baixos na renda dos mais ricos. A reforma de 2023 começou uma transição até 2033.
 - **Bolsa Família**: (Internos) Criado em 2003, transfere renda a famílias pobres com crianças na escola, e é referência mundial em combate à fome.
 
@@ -992,7 +992,7 @@ https://brazilianculture.biblioverse.org/pt/politica-e-economia.html
 
 - **PT**: (Maiores partidos · 1980) Partido dos Trabalhadores, de esquerda, surgiu do sindicalismo do ABC, com Lula. Governou de 2003 a 2016 e voltou em 2023.
 - **PL**: (Maiores partidos · 2006) Partido Liberal, de direita, é o partido da família Bolsonaro. Elegeu a maior bancada da Câmara em 2026, com 121 deputados.
-- **União Brasil**: (Centrão · 2022) Fusão do DEM com o PSL. De centro-direita, tem ministérios e muitos prefeitos pelo país.
+- **União Brasil**: (Centrão · 2022) Fusão do DEM com o PSL. De centro-direita, forma com o PP a federação União Progressista e tem muitos prefeitos pelo país.
 - **PP**: (Centrão · 1995) Progressistas, herdeiro da Arena, da ditadura, é um dos partidos mais influentes do Centrão.
 - **Republicanos**: (Centrão · 2005) Ligado à Igreja Universal e com forte presença evangélica. Inclui Tarcísio de Freitas, reeleito governador de São Paulo em 2026.
 - **MDB**: (Centrão · 1980) Herdeiro da oposição consentida na ditadura, está no poder com quase todos os presidentes desde a redemocratização.

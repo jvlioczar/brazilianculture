@@ -333,8 +333,8 @@ function brMap(withEu){
     <path class="land" d="${MAP.br}"/>
     ${withEu ? `<path class="other" d="${MAP.eu}"/>
     ${lab(-9, -63, t('Amazônia', 'Amazon'), 'lbl-out')}
-    <g class="pop"><text class="pop-br" x="${MAP.w * .5}" y="${MAP.h * .36}"><tspan class="pl" x="${MAP.w * .5}" dy="0">${t('Brasil', 'Brazil')}</tspan><tspan x="${MAP.w * .5}" dy="50">${t('213 mi', '213m')}</tspan></text>
-      <text class="pop-au" x="${MAP.w * .5}" y="${MAP.h * .36 + 110}"><tspan class="pl" x="${MAP.w * .5}" dy="0">${t('Europa', 'Europe')}</tspan><tspan x="${MAP.w * .5}" dy="40">${t('745 mi', '745m')}</tspan></text></g>` : ''}
+    <g class="pop"><text class="pop-br" x="${MAP.w * .5}" y="${MAP.h * .36}"><tspan class="pl" x="${MAP.w * .5}" dy="0">${t('Brasil', 'Brazil')}</tspan><tspan x="${MAP.w * .5}" dy="50">${t('214 mi', '214m')}</tspan></text>
+      <text class="pop-au" x="${MAP.w * .5}" y="${MAP.h * .36 + 110}"><tspan class="pl" x="${MAP.w * .5}" dy="0">${t('Europa', 'Europe')}</tspan><tspan x="${MAP.w * .5}" dy="40">${t('743 mi', '743m')}</tspan></text></g>` : ''}
     <g class="dots">${dots}</g><g class="nums">${nums.join('')}</g></svg>`;
 }
 if ($('landFig') && MAP) {
