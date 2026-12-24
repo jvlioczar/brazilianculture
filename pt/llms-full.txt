@@ -414,7 +414,7 @@ https://brazilianculture.biblioverse.org/pt/comida.html
 - **Tapioca**: (Ingredientes) Goma de mandioca feita em frigideira, recheada de tudo. Tecnologia indígena que hoje é moda em todo o país.
 - **Dendê**: (Ingredientes) O azeite de palma alaranjado, vindo da África, que dá à cozinha baiana o sabor e a cor.
 - **Frutas nativas**: (Ingredientes) Cupuaçu, jabuticaba, caju, pitanga, cajá, graviola, açaí. Boa parte delas nem tem tradução para o inglês.
-- **Cafézinho**: (Bebidas) Forte, pequeno, doce. O Brasil é o maior produtor mundial de café há mais de 150 anos, e oferecer um é o gesto básico de hospitalidade.
+- **Cafezinho**: (Bebidas) Forte, pequeno, doce. O Brasil é o maior produtor mundial de café há mais de 150 anos, e oferecer um é o gesto básico de hospitalidade.
 - **Caipirinha**: (Bebidas) Cachaça, limão, açúcar e gelo. Patrimônio nacional, o drinque brasileiro mais famoso do mundo.
 - **Cachaça**: (Bebidas) Destilado de cana-de-açúcar com denominação própria e milhares de marcas e de apelidos: branquinha, marvada, pinga.
 - **Chimarrão**: (Bebidas) Erva-mate em cuia, com bomba de metal e água quente, herança guarani. Em Porto Alegre, anda com a pessoa até na rua.
@@ -517,7 +517,7 @@ https://brazilianculture.biblioverse.org/pt/paixoes-nacionais.html
 - **O churrasco**: (Na mesa) Mais um evento social do que uma refeição: alguém fica horas na churrasqueira, a carne sai aos poucos e todo mundo tem opinião sobre o sal. Qualquer desculpa serve.
 - **O almoço de domingo**: (Na mesa) A família inteira na casa da avó, com comida demais, barulho e alguém perguntando quando você vai casar.
 - **A hospitalidade do interior**: (Na mesa) Nas cidades pequenas e na roça, as pessoas adoram receber, e a mesa enche antes mesmo de você sentar. Terminou o prato? Vão mandar repetir: “você não comeu nada!”. Dizer não raramente funciona.
-- **Cafézinho**: (Na mesa) Oferecido em casa, no escritório e até na oficina mecânica. Recusar exige explicação.
+- **Cafezinho**: (Na mesa) Oferecido em casa, no escritório e até na oficina mecânica. Recusar exige explicação.
 - **Assistir futebol**: (Na tela) O time muitas vezes vem de família, e a escolha é para a vida. Na pesquisa Datafolha de 2026, 63% têm algum interesse por futebol e 36% não têm nenhum. Ou seja, nem todo mundo.
 - **A novela**: (Na tela) Por décadas, o país organizou a noite em torno da novela das nove. Em 2025, o remake de Vale Tudo fez o Brasil inteiro perguntar de novo quem matou Odete Roitman.
 - **BBB**: (Na tela) No ar desde 2002, ocupa o começo de todo ano com brigas, memes e discursos de eliminação. Um paredão do BBB 20 teve mais de 1,5 bilhão de votos e entrou para o Guinness.

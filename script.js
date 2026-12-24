@@ -30,7 +30,7 @@ const CH_ALL = [ [ "famosos", "famosos.html", "Famosos", "Atletas, atores, escri
   [ "invencoes", "invencoes.html", "Invenções e ciência", "Avião, Pix, urna eletrônica", "#8fd3f4", "#0c2016", "inventions.html", "Inventions and science", "Planes, Pix, electronic ballots" ],
   [ "virais", "virais-e-memes.html", "Virais e memes", "Memes, lendas e comediantes", "#ff8fb1", "#0c2016", "virals-and-memes.html", "Virals and memes", "Memes, legends and comedians" ],
   [ "paixoes", "paixoes-nacionais.html", "Paixões nacionais", "Barzinho, novela, carros e o caramelo", "#d08a3a", "#0c2016", "national-passions.html", "National passions", "Bars, telenovelas, cars and the caramelo" ],
-  [ "dicionario", "dicionario.html", "Dicionário Brasileiro", "Saudade, gambiarra, cafuné e mais", "#2e6bff", "#fff8ea", "brazilian-dictionary.html", "Brazilian Dictionary", "Saudade, gambiarra, cafuné and more" ],
+  [ "dicionario", "dicionario.html", "Dicionário Brasileiro", "Saudade, gambiarra, cafuné e mais", "#2560f0", "#fff8ea", "brazilian-dictionary.html", "Brazilian Dictionary", "Saudade, gambiarra, cafuné and more" ],
   [ "recordes", "recordes.html", "Recordes", "A maior floresta do mundo e mais", "#0a7d4f", "#fff8ea", "records.html", "Records", "The world’s largest rainforest and more" ],
   [ "curiosidades", "curiosidades.html", "Curiosidades", "O nome vem de uma árvore", "#ff9f1c", "#0c2016", "fun-facts.html", "Fun facts", "Named after a tree" ],
   [ "natureza", "natureza.html", "Fauna e flora", "Onças, araras, ipês e capivaras", "#7fc24a", "#0c2016", "wildlife-and-plants.html", "Wildlife and plants", "Jaguars, macaws and capybaras" ],
@@ -109,9 +109,9 @@ $('top').innerHTML = `<div class="wrap">
   <a class="tbtn lang" href="${otherLang(PAGE)}" hreflang="${t('en', 'pt-BR')}" lang="${t('en', 'pt-BR')}" aria-label="${t('Read in English', 'Ler em português')}">${t('EN', 'PT')}</a>
   <button class="tbtn" id="themeBtn" type="button" aria-label="${t('Alternar tema', 'Toggle theme')}"></button>
 </div>`;
-/* idioma: o <head> de cada página redireciona pela escolha guardada (ou pelo navegador na primeira visita);
-   trocar pelo botão do cabeçalho grava a nova escolha */
-document.querySelector('#top .lang').addEventListener('click', () => { try { localStorage.setItem('bc-lang', EN ? 'pt' : 'en'); } catch (e) {} });
+/* idioma: quem manda é o endereço (inglês na raiz, português em /pt/), sem troca automática. O botão é um link
+   para a mesma página no outro idioma. A linha abaixo só apaga a escolha que versões antigas guardavam */
+try { localStorage.removeItem('bc-lang'); } catch (e) {}
 /* transição entre páginas interrompida (clique rápido, voltar) não é erro: só silencia as promessas */
 ['pageswap', 'pagereveal'].forEach(ev => addEventListener(ev, e => {
   const vt = e.viewTransition;
@@ -222,7 +222,7 @@ const land = (el, delay = 0) => anim(el, [
 const goY = y => scrollTo({top: y, behavior: reduced ? 'auto' : 'smooth'});
 const goEl = el => goY(el.getBoundingClientRect().top + scrollY - (parseInt(getComputedStyle(document.documentElement).scrollPaddingTop) || 0));
 
-/* Abertura: o cafézinho de boas-vindas (uma vez por sessão) */
+/* Abertura: o cafezinho de boas-vindas (uma vez por sessão) */
 if ($('gate')) {
   let seen = false;
   try { seen = sessionStorage.getItem('bc-ack') === '1'; } catch (e) {}
@@ -300,7 +300,7 @@ if ($('hero')) {
 
 /* Faixa com gírias */
 if ($('mq')) {
-  const words = ['saudades', 'eita', 'tá ligado', 'cafuné', 'valeu', 'oxente', 'uai', 'bah', 'tamo junto', 'gambiarra', 'cafézinho', 'show de bola', 'partiu', 'jeitinho', 'nossa', 'sextou'];
+  const words = ['saudades', 'eita', 'tá ligado', 'cafuné', 'valeu', 'oxente', 'uai', 'bah', 'tamo junto', 'gambiarra', 'cafezinho', 'show de bola', 'partiu', 'jeitinho', 'nossa', 'sextou'];
   const run = words.map(w => `<span>${esc(w)}</span><i aria-hidden="true">✶</i>`).join('');
   $('mq').innerHTML = run + run;
 }
@@ -503,7 +503,7 @@ const WAY = EN ? [
   ['Zoeira', 'Everything becomes a joke, even a national tragedy. Brazil’s internet invades comment sections worldwide: “zoeira never ends”.'],
   ['Gambiarra', 'Fixed it with tape and it works? Sorted. Short on money, rich in creativity. From the TV aerial with steel wool to the car repaired with wire.'],
   ['Everything’s a party', 'Carnival, June festivals, barbecues, birthdays, even a team’s match: a reason to gather family, neighbours and whoever turns up. There’s always room for one more.'],
-  ['Cafézinho, rapidinho', 'The diminutive softens everything: um minutinho (a little minute), um favorzinho (a little favour). And nobody believes “a little minute” really lasts a minute.']
+  ['Cafezinho, rapidinho', 'The diminutive softens everything: um minutinho (a little minute), um favorzinho (a little favour). And nobody believes “a little minute” really lasts a minute.']
 ] : [
   ['Jeitinho', 'Sempre se dá um jeito. Pode ser a criatividade que resolve o impossível ou a regra contornada na conversa. O país tem orgulho e vergonha disso ao mesmo tempo.'],
   ['Saudade', 'Sentir falta de alguém, de um lugar ou de um tempo, com carinho. É a palavra favorita da língua, cantada em todo samba e toda sofrência.'],
@@ -511,7 +511,7 @@ const WAY = EN ? [
   ['Zoeira', 'Tudo vira piada, inclusive a tragédia nacional. A internet brasileira invade os comentários do mundo inteiro: é a “zoeira never ends”.'],
   ['Gambiarra', 'Prendeu com fita, funcionou? Está resolvido. Falta dinheiro, sobra criatividade. Da antena de TV com bombril ao conserto do carro com arame.'],
   ['Tudo vira festa', 'Carnaval, São João, churrasco, aniversário e até jogo do time: motivo para reunir a família, os vizinhos e quem mais chegar. Sempre cabe mais um.'],
-  ['Cafézinho, rapidinho', 'O diminutivo suaviza tudo: um minutinho, um favorzinho, um beijinho. E ninguém acredita que “um minutinho” dure mesmo um minuto.']
+  ['Cafezinho, rapidinho', 'O diminutivo suaviza tudo: um minutinho, um favorzinho, um beijinho. E ninguém acredita que “um minutinho” dure mesmo um minuto.']
 ];
 const WAYC = ['#00843d', '#ffc72c', '#0b3d91', '#ff8fb1', '#7b2fbe', '#0a7d4f', '#ff6b4a'];
 if ($('wayRow')) {
@@ -523,6 +523,9 @@ if ($('wayRow')) {
   const horiz = () => !reduced && innerWidth > 760;
   const span = () => track.offsetHeight - innerHeight;
   const size = () => {
+    // quando a fileira rola de lado (celular ou menos movimento), o teclado também precisa alcançá-la
+    if (horiz()) ['tabindex', 'role', 'aria-label'].forEach(a => row.removeAttribute(a));
+    else { row.tabIndex = 0; row.setAttribute('role', 'region'); row.setAttribute('aria-label', t('Cartões, role para o lado', 'Cards, scroll sideways')); }
     if (!horiz()) { track.style.height = ''; row.style.transform = ''; return; }
     track.style.height = (row.scrollWidth - innerWidth + innerHeight * 1.2) + 'px';
   };
@@ -700,7 +703,7 @@ cmp('cmpLideres', A.comparaLideres);
 function renderRecs(tag){
   if (!$('recs').previousElementSibling?.matches('h2.vh') && !$('recs').closest('section')?.querySelector('h2')) $('recs').insertAdjacentHTML('beforebegin', `<h2 class="vh">${t('Lista de recordes', 'List of records')}</h2>`);
   $('recs').innerHTML = A.recordes.map((r, i) => [r, i]).filter(([r]) => !tag || r.t === tag).map(([r, i]) =>
-    `<article class="rec rv" id="recordes-${i}"><span class="k">${esc(r.k)}</span><h3>${esc(r.n)}</h3><p>${esc(r.d)}</p>
+    `<article class="rec rv" id="recordes-${i}"><span class="k">${esc(r.k)}</span><h2>${esc(r.n)}</h2><p>${esc(r.d)}</p>
      <div class="meta">${esc(r.t)}${r.wk === '' ? '' : ` · <a class="more" href="${wiki(r)}" target="_blank" rel="noopener">${t('Saiba mais', 'Find out more')}</a>`}</div></article>`).join('');
   reveal($('recs'));
 }
@@ -756,7 +759,7 @@ if ($('cityBars')) {
 function renderHistory(tag){
   if (!$('timeline').previousElementSibling?.matches('h2.vh')) $('timeline').insertAdjacentHTML('beforebegin', `<h2 class="vh">${t('Linha do tempo', 'Timeline')}</h2>`);
   $('timeline').innerHTML = A.historia.map((h, i) => [h, i]).filter(([h]) => !tag || h.t === tag).map(([h, i]) =>
-    `<article class="ev rv" id="historia-${i}"><span class="y">${esc(h.y)}</span><h3>${esc(h.n)}</h3><p>${esc(h.d)}</p><div class="meta">${esc(h.t)}</div></article>`).join('');
+    `<article class="ev rv" id="historia-${i}"><span class="y">${esc(h.y)}</span><h2>${esc(h.n)}</h2><p>${esc(h.d)}</p><div class="meta">${esc(h.t)}</div></article>`).join('');
   reveal($('timeline'));
 }
 if ($('timeline')) {
@@ -777,7 +780,7 @@ function quizDraw(){
     const msg = p === 1 ? t('Arretado! Você tem ginga: é brasileiro de coração.', 'Arretado! You’ve got ginga: Brazilian at heart.')
       : p >= .7 ? t('Show de bola! Já dá para se virar em qualquer churrasco.', 'Show de bola! You’d hold your own at any churrasco.')
       : p >= .4 ? t('Tá quase! Mais uma volta pelo guia e você chega lá.', 'Almost! One more lap of the guide and you’ll get there.')
-      : t('Vixe... Vale reler o guia com um cafézinho na mão.', 'Vixe... Worth another read of the guide, cafézinho in hand.');
+      : t('Vixe... Vale reler o guia com um cafezinho na mão.', 'Vixe... Worth another read of the guide, cafezinho in hand.');
     box.innerHTML = `<div class="res"><div class="sc">${Q.ok}/${n}</div><p>${msg}</p>
       <button class="btn" type="button" id="qAgain">${t('Jogar de novo', 'Play again')}</button></div>`;
     $('qAgain').onclick = quizStart;

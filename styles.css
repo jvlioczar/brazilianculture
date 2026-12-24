@@ -47,6 +47,12 @@
 #bvbar{position:absolute!important}
 html{scroll-padding-top:calc(var(--bar) + var(--head) + 14px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:hidden}
+/* lugar reservado para o que chega depois (barra da BiblioVerse, faixa de paradas e quiz), para a página não pular */
+@media screen{body{padding-top:36px}}
+@media screen and (scripting:enabled){
+  body:not([data-page="inicio"]) .top + main{margin-top:53px}
+  .quiz:empty{min-height:390px}
+}
 body.gated,body.menu-open{overflow:hidden}
 a{color:inherit}
 img,svg{display:block}
@@ -89,7 +95,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .menu li{display:flex;opacity:0;transform:translateY(-14px);animation:menuIn .5s var(--e-out) forwards;animation-delay:calc(var(--k,0) * 28ms)}
 @keyframes menuIn{to{opacity:1;transform:none}}
 .menu li a{position:relative;overflow:hidden;flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:10px;min-height:118px;text-decoration:none;padding:16px 84px 16px 18px;border-radius:16px;background:var(--c);color:var(--fg);transition:transform .35s var(--spring),box-shadow .25s}
-.menu li a .mono,.menu li a .lq,.menu li a small{color:inherit;opacity:.78}
+.menu li a .mono,.menu li a .lq,.menu li a small{color:inherit}
 .menu li a b{display:block;font:400 26px/1 var(--display)}
 .menu li a small{display:block;font-size:13.5px;line-height:1.3;margin-top:4px}
 .menu li a .art{position:absolute;right:10px;top:50%;width:64px;height:64px;margin-top:-32px;transform-origin:50% 100%}
@@ -358,6 +364,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .clock-big b{color:var(--wattle)}
 .clock p:last-child{font-size:19px;max-width:720px;opacity:.85}
 .inline{color:var(--wattle);font-weight:700;text-decoration:none;border-bottom:2px solid currentColor}
+.subp .inline{color:var(--ink);border-bottom-color:var(--ochre)}
 
 /* Ato III · pontos */
 .people{display:grid;grid-template-columns:auto 1fr;gap:70px;align-items:center}
@@ -379,7 +386,6 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .way-card{flex:none;width:clamp(280px,30vw,380px);min-height:min(400px,48vh);background:var(--c);color:var(--fg);padding:44px 30px 36px;display:flex;flex-direction:column}
 .way-card{transform:rotate(calc(var(--r,0deg) + var(--tilt,0deg)));transform-origin:50% 100%}
 .way-card:nth-child(even){translate:0 18px}
-.way-card .mono{opacity:.7}
 .way-card h3{font-weight:400;font-size:clamp(34px,3.4vw,46px);line-height:.95;letter-spacing:0;margin:auto 0 16px}
 .way-card p{margin:0;font-size:16.5px;line-height:1.45}
 @media (max-width:760px),(prefers-reduced-motion:reduce){
@@ -393,8 +399,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .stamp{display:flex;flex-direction:column;min-height:330px;text-decoration:none;background:var(--c);color:var(--fg);padding:30px 24px 30px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
 .stamp .art{width:120px;height:120px;margin:18px 0 auto;transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
 .stamp b{font:400 28px/1 var(--display);letter-spacing:0;margin-top:18px}
-.stamp small{font-size:14.5px;opacity:.8;margin-top:6px}
-.stamp .mono{opacity:.7}
+.stamp small{font-size:14.5px;margin-top:6px}
 .stamps li:nth-child(odd) .stamp{transform:rotate(-.8deg)}
 .stamps li:nth-child(even) .stamp{transform:rotate(.8deg)}
 .stamps .rv{transition-delay:calc(var(--i)*70ms)}
@@ -499,7 +504,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .rec .k{font:400 clamp(40px,4.6vw,60px)/.95 var(--display);letter-spacing:0;color:var(--ochre)}
 .rec:nth-child(3n+2) .k{color:var(--gum)}
 .rec:nth-child(3n) .k{color:var(--sea)}
-.rec h3{font-size:22px;margin:14px 0 6px}
+.rec h2,.rec h3{font-size:22px;margin:14px 0 6px}
 .rec p{margin:0;font-size:15.5px;color:var(--ink-2)}
 .rec .meta{margin-top:12px}
 .rec .meta .more{font:700 13px var(--body);letter-spacing:0;text-transform:none;margin:0}
@@ -545,7 +550,7 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 .ev{position:relative;padding:0 0 34px;scroll-margin-top:140px}
 .ev::before{content:"";position:absolute;left:-28px;top:9px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 3px var(--c)}
 .ev .y{font:500 13px var(--mono);letter-spacing:.08em;color:var(--muted)}
-.ev h3{font-size:25px;line-height:1.1;margin:4px 0 6px}
+.ev h2,.ev h3{font-size:25px;line-height:1.1;margin:4px 0 6px}
 .ev p{margin:0;color:var(--ink-2);max-width:720px;font-size:16px}
 .ev .meta{margin-top:8px}
 :root[data-theme="dark"] .tl::before{background:#00843d}
@@ -584,9 +589,8 @@ h1,h2,h3{font-family:var(--display);font-optical-sizing:auto;font-weight:400;fon
 /* próxima parada */
 .nextstop{position:relative;display:block;overflow:hidden;background:var(--c);color:var(--fg);text-decoration:none;margin-top:60px;isolation:isolate}
 .nextstop .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;padding:90px 0 110px}
-.nextstop .mono{opacity:.75}
 .nextstop b{display:block;font:400 clamp(56px,10vw,150px)/.86 var(--display);letter-spacing:0;margin:16px 0 12px}
-.nextstop .d{display:block;font-size:19px;opacity:.85}
+.nextstop .d{display:block;font-size:19px}
 .nextstop .go{display:inline-block;margin-top:26px;font-weight:700;border-bottom:2px solid currentColor;transition:letter-spacing .3s}
 .nextstop .art{width:clamp(140px,20vw,260px);transition:transform .6s cubic-bezier(.3,1.5,.5,1)}
 .nextstop:hover .go{letter-spacing:.04em}
@@ -938,7 +942,7 @@ main:focus{outline:none}
 
 /* olhar indígena nas datas: um bloco à parte, em ocre, abaixo do texto */
 .card .crit{margin:6px 0 2px;padding:12px 14px;border-radius:12px;background:color-mix(in srgb,var(--ochre) 14%,transparent);font-size:15px;line-height:1.45}
-.card .crit b{display:block;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ochre);margin-bottom:4px}
+.card .crit b{display:block;font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:color-mix(in srgb,var(--ochre) 65%,var(--ink));margin-bottom:4px}
 
 /* Sobre: privacidade em texto corrido */
 .privacy .prose{max-width:760px}
